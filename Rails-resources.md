@@ -1,0 +1,4 @@
+- [Ruby Documentation](https://www.ruby-lang.org/en/documentation/)
+- [Agile Webentwicklung mit Ruby on Rails SoSe 2012](http://www-lehre.inf.uos.de/~ror/)
+- [Ruby on Rails Guides](http://guides.rubyonrails.org/)
+- [Ruby on Rails API](http://api.rubyonrails.org/)
