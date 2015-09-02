@@ -1,0 +1,64 @@
+Jeder sollte 3 Icons (Bilder) für das Spiel erstellen
+Tipps:
+-Zeichenqualität egal, Blender rendering oder Space Engineers Screenshots(eigene Kreation)
+Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
+
+Forschung:
+Hülle - Artur b:
+Laser - Felix S.
+Spionage - Sebastian
+Triebwerke - Atrur B.
+Ionen
+Schilde - Artur B.
+Pilotentraining
+Kinetik - Patrick P.
+Pioniersausbildung - Artur B.
+Netzwerk - Alex T.
+
+Stationen:
+Minearielscanner
+Kristallscanner
+Treibstoffscanner
+Baugebäude: Nils B.
+Werft: Nils B.
+Energiegenerator - Patrick P.
+Verbrennungsgenerator
+Metalllager
+Kristalllager
+Treibstofflager
+Metalltresor
+Kristalltresor
+Treibstofftresor
+Erweiterungsplattform
+Reparaturgebäude - Patrick P.
+
+Schiffe:
+Raketenwerfer Nils B.
+Lasergeschütze klein 
+Lasergeschütze groß
+Ionenbeschleuniger klein
+Ionenbeschleuniger groß
+Massenbeschleuniger
+orb. Waffenplattform Alex T.
+??? - Felix S.
+Solarpanel Alex T.
+Schild klein - Sebastian
+Schild groß -Sebastian
+Ressourcenschiff
+Transporter klein - Nils B.
+Transporter groß - Felix S.
+Spionagedrohne
+Jäger- Alex T.
+Fregatte
+Kreuzer
+Bomber
+Zerstörer - Felix S.
+Bombenteleporter
+EMP-Schiff
+mob. Schildgenerator - Sebastian
+
+Ressourcenicons:
+Bildgröße 64x64 Pixel mit Hintergrund Format: PNG
+Metalle
+Kristalle - Patrick P.
+Treibstoff
