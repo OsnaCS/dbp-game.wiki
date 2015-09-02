@@ -6,6 +6,12 @@
 
 - Nils Affing: @NilsAffing
 - Alexander Altemöller: @AlexanderAltemoeller
-- Andreas Schröder: @AndreasSchroeder
+- Nils Baumgartner: @Jack5496
+- Artur Burghardt: @arturunios
 - Philipp Kechlo: @pkechlo
 - Oliver Nienhüser: @onienhueser
+- Patrick Pfeiffer: @P-Pfeiffer
+- Sebastian Runde: @SebastianRunde
+- Felix Sandfort: @fsandfort
+- Andreas Schröder: @AndreasSchroeder
+- Alexander Tessmer: @fizzule
