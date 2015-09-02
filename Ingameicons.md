@@ -1,4 +1,4 @@
-Jeder sollte 3 Icons (Bilder) für das Spiel erstellen
+Jeder sollte 2-3(*) Icons (Bilder) für das Spiel erstellen
 Tipps:
 -Zeichenqualität egal, Blender rendering oder Space Engineers Screenshots(eigene Kreation)
 Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
@@ -62,3 +62,5 @@ Bildgröße 64x64 Pixel mit Hintergrund Format: PNG
 Metalle
 Kristalle - Patrick P.
 Treibstoff
+
+(*) Jeder der nur zwei Icons erstellt, "darf" etwaige zusätzliche Bilder erstellen. 
