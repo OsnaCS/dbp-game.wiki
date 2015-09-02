@@ -1,4 +1,4 @@
-Jeder sollte 2-3(*) Icons (Bilder) für das Spiel erstellen
+Jeder sollte 2-3(*) Icons (Bilder) für das Spiel erstellen suchen
 Tipps:
 -Zeichenqualität egal, Blender rendering oder Space Engineers Screenshots(eigene Kreation)
 Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
