@@ -1,1 +1,1 @@
-siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
+Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
