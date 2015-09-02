@@ -14,4 +14,5 @@
 - Sebastian Runde: @SebastianRunde
 - Felix Sandfort: @fsandfort
 - Andreas Schröder: @AndreasSchroeder
+- Maren Steinkamp: @MarenSteinkamp
 - Alexander Tessmer: @fizzule
