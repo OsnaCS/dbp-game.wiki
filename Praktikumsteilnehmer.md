@@ -8,6 +8,7 @@
 - Alexander Altemöller: @AlexanderAltemoeller
 - Nils Baumgartner: @Jack5496
 - Artur Burghardt: @arturunios
+- Heiner Burke: @heburke
 - Philipp Kechlo: @pkechlo
 - Oliver Nienhüser: @onienhueser
 - Patrick Pfeiffer: @P-Pfeiffer
