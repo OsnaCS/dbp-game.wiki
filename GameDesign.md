@@ -42,15 +42,15 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 
 ##Benutzer
 
-- Ein Benutzer besitzt eine ID, Emailadresse, Avatarbild, Loginname, Loginpasswort und einen Anzeigenickname
-- Ein Benutzer besitzt einen Rangpunktestand
-- Ein Benutzer besitzt 1-9 Mutterschiffe
+- Ein Benutzer besitzt eine ID, Emailadresse, Avatarbild, Loginname, Loginpasswort und einen Anzeigenickname.
+- Ein Benutzer besitzt einen Rangpunktestand.
+- Ein Benutzer besitzt eine Tabelle mit allen Nachrichten die ihm zukamen, sowie dem Absender und einem Zeitstempel.
+- Ein Benutzer besitzt 1-9 Mutterschiffe.
 - Ein Benutzer besitzt eine Tabelle mit jeder Forschung und dem aktuellen Level.
 - Ein Benutzer besitzt einen Zeitstempel der letzten Aktualisierung.
 - Ein Benutzer besitzt eine Tabelle mit allen Einheitsverbänden, die unterwegs sind. Die Informationen sind:
   - Anzahl und Typ der Einheiten, die unterwegs sind.
   - Art der Reise
-  - Stationierungsdauer für Stationierungsreisetyp
   - Startzeit
   - Gesamtreisezeit
   - Startmutterschiff
@@ -123,8 +123,30 @@ Netzwerk|0|160|100|12|Spionage 12|/
 
 ###Nachrichten
 
+Eine Nachricht besitzt einen Inhalt einen Zeitstempel und einen Absender und wird beim Empfänger gespeichert.
+
 ###Spionage
 
 ###Expeditionen
 
 ###Reisen
+
+Man wählt für jeden Einheitstyp die Anzahl die in diesem Einheitsverband mitfliegen soll.
+Dann wählt man die Art der Reise.
+Angriff oder Handel.
+Bei einem Angriff startet ein Kampfevent beim Eintreffen der Flotte, danach fliegt sie zurück.
+Bei einem Handel werden alle Ressourcen am Ziel abgegeben und die Flotte fliegt zurück, sofern das Mutterschiff nicht das des Benutzers ist.
+
+Jede Reise weiß ihren Start und ihr Ziel, sowie die Start und die Gesamtzeit.
+Jede Strecke ist eine einzelne Reise(Rückflug ist immer Handel).
+Jede Reise wird bei Start und Ziel Benutzer abgespeichert und angezeigt.
+Der Treibstoff ist nur für den Hinweg relevant.
+Der Treibstoff ist direkt nach Start der Reise verloren und blockiert nicht mehr den Lagerraum.
+
+Die Gesamtzeit berechnet sich wie folgt:
+Zeit in Minuten = RangpunkteStart/RangpunkteZiel
+
+Die benötigte Treibstoffmenge berechnet sich wie folgt:
+
+
+
