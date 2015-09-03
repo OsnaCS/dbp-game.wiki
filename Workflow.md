@@ -24,7 +24,7 @@ und
  ausführen
 
 
-3) Zum schluss noch per `git push` die Daten 
+3) Zum schluss noch per `git push` die Daten befördern und danach ein pull request erstellen
 
 
 
