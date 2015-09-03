@@ -1,7 +1,5 @@
 Jemand möge das noch aufhübschen!!!
 
-[#30](https://github.com/osnaCS/dbp-game/issues/30)
-
 # Vortrag
 
 Jemand soll bitte mitschreiben
