@@ -19,3 +19,4 @@
 - Andreas Schröder: @AndreasSchroeder
 - Maren Steinkamp: @MarenSteinkamp
 - Alexander Tessmer: @fizzule
+- David Bartholomäus: @dbarthol
