@@ -63,7 +63,14 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 
 ##Forschung
 
-
+Die Forschungszeit wird mit jedem Level doppelt so hoch.
+Die Startzeiten sind unterteilt in 4 Tiers.
+|Tier|Startzeit|
+|---|---|
+1 | 2 Minuten
+2 | 4 Minuten
+3 | 8 Minuten
+4 | 1 Tag
 
 ##Mutterschiffe
 
