@@ -18,18 +18,21 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
   - Einstellungen(Einstellungen für Email, Avatar, etc.)
   - Rangliste(Erster auf Rangliste)
   - Handel(Serverseitiger Ressourcentauscher)
+  - Management
   - Forschungen
   - Stationen
   - Anlagen
   - Einheiten
 
+  - Navigation
+
 - Unten auf der Seite befindet sich ein Footer.
  
-- Rechts von der Spielerinformationsfläche befindet sich das Spielbanner mit Spielnamen
+- Rechts von der Spielerinformationsfläche befindet sich das Spielbanner mit Spielnamen.
 
-- Rechts von der Rangpunkteanzeige werden die Mutterschiffsspezifischen Ressourcen des aktuell ausgewählten Mutterschiffes angezeigt
+- Rechts von der Rangpunkteanzeige werden die Mutterschiffsspezifischen Ressourcen des aktuell ausgewählten Mutterschiffes angezeigt.
 
-- Rechts von der Menüleiste befindet sich das Hauptfenster
+- Rechts von der Menüleiste befindet sich das Hauptfenster.
 
 - Rechts im Hauptfenster werden die Mutterschiffe angezeigt mit einem Highlight auf dem aktuell ausgewählten Mutterschiff. Ein Klick auf ein anderes Mutterschiff wechselt das aktive Mutterschiff.
 
@@ -44,24 +47,46 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 - Ein Benutzer besitzt 1-9 Mutterschiffe
 - Ein Benutzer besitzt eine Tabelle mit jeder Forschung und dem aktuellen Level.
 - Ein Benutzer besitzt einen Zeitstempel der letzten Aktualisierung.
+- Ein Benutzer besitzt eine Tabelle mit allen Einheitsverbänden, die unterwegs sind. Die Informationen sind:
+  - Anzahl und Typ der Einheiten, die unterwegs sind.
+  - Art der Reise
+  - Stationierungsdauer für Stationierungsreisetyp
+  - Startzeit
+  - Gesamtreisezeit
+  - Startmutterschiff
+  - Zielmutterschiff
 
 ## Rangliste
 
-Eine Tabelle mit allen Spielern und ihren Rangpunkten
-Ein Spieler erhält Rangpunkte durch Spielzeit oder am Ende eines Kampfes.
+- Eine Tabelle mit allen Spielern und ihren Rangpunkten.
+- Ein Spieler erhält Rangpunkte durch Spielzeit oder am Ende eines Kampfes.
 
 ##Forschung
 
-##Schiffe
 
-Ein Schiff 
 
+##Mutterschiffe
+
+- Ein Mutterschiff besitzt Werte für jede der drei Ressourcen.
+- Ein Mutterschiff besitzt eine Tabelle mit allen Stationen die Energy erzeugen oder verbrauchen und dazu den Prozentwert für die Auslastung der Stationen.
+- Ein Mutterschiff besitzt eine Tabelle mit allen Bauaufträgen(Bestehend aus Anlage/Einheit/Forschung/Station und der dazugehörigen Startzeit und Gesamtzeit und der Höhe der Änderung).
+- Ein Mutterschiff besitzt eine Tabelle mit allen Stationen und dem aktuellen Level.
+- Ein Mutterschiff besitzt eine Tabelle mit allen Anlagen und der aktuellen Anzahl.
+- Ein Mutterschiff besitzt eine Tabelle mit allen Einheiten und der aktuellen Anzahl.
+
+##Management
+
+- Anzeige der Energiestationsauslastungen und einem Slider zur Anpassung dieser Werte.
 
 ##Stationen
+
+
 
 ##Anlagen
 
 ##Einheiten
+
+##Navigation
 
 ##Interaktion
 
