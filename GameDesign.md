@@ -73,6 +73,21 @@ Die Startzeiten sind unterteilt in 4 Tiers.
 3 | 8 Minuten
 4 | 1 Tag
 
+Die Forschungskosten werden mit einem Faktor von 500 multipliziert.
+
+|Forschung|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Forschungsgebäude- vorrausetzung|Forschungs- vorraussetzung I|Forschungs- vorraussetzung II|
+|---|---|---|---|---|---|---|
+Hüllen|10|0|0|2|/|/
+Laser|4|3|0|2|/|/
+Spionage|0|3|1|2|/|/
+Triebwerk|8|0|3|4|Hüllen 4|/
+Ionen|4|8|0|6|Laser 10|/
+Schild|0|6|2|8|Hüllen 10|Ionen 2
+Pilotentraining|20|0|5|8|Triebwerk 4|/
+Kinetik|20|10|0|10|Ionen 10|/
+Pioniersausbildung|320|0|100|12|Pilotentraining 8|/
+Netzwerk|0|160|100|12|Spionage 12|/
+
 ##Mutterschiffe
 
 - Ein Mutterschiff besitzt Werte für jede der drei Ressourcen.
