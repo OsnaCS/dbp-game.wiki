@@ -144,9 +144,10 @@ Der Treibstoff ist nur für den Hinweg relevant.
 Der Treibstoff ist direkt nach Start der Reise verloren und blockiert nicht mehr den Lagerraum.
 
 Die Gesamtzeit berechnet sich wie folgt:
-Zeit in Minuten = RangpunkteStart/RangpunkteZiel
+V := Geschwindigkeit der langsamsten Einheit im Einheitsverband
+Zeit in Minuten = ((RangpunkteStart/RangpunkteZiel)^2)*(960/V) * Randomwert(0,8;1,2)
 
 Die benötigte Treibstoffmenge berechnet sich wie folgt:
-
+Treibstoffmenge in Einheiten Treibstoff = (Hüllenmaß + Frachtraummaß)*(Zeit in Stunden)
 
 
