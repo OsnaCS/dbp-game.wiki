@@ -20,7 +20,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 
 |Stationen|Person|
 |---| ---|
-|Minearielscanner|
+|Metallscanner|
 |Kristallscanner|
 |Treibstoffscanner|
 |Baugebäude| Nils B|
