@@ -65,6 +65,7 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 
 Die Forschungszeit wird mit jedem Level doppelt so hoch.
 Die Startzeiten sind unterteilt in 4 Tiers.
+
 |Tier|Startzeit|
 |---|---|
 1 | 2 Minuten
