@@ -26,7 +26,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Baugebäude| Nils B|
 |Werft| Nils B|
 |Energiegenerator | Patrick P|
-|Verbrennungsgenerator||
+|Verbrennungsgenerator|
 |Metalllager||
 |Kristalllager||
 |Treibstofflager||
@@ -36,8 +36,8 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Erweiterungsplattform||
 |Reparaturgebäude | Patrick P|
 
-|Schiffe||
-|---| ---|
+|Schiffe|||
+|---| ---| --- |
 |Raketenwerfer |Nils B.|
 |Lasergeschütze klein ||
 |Lasergeschütze groß||
