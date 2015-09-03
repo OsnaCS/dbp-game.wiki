@@ -6,9 +6,9 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Forschung:|Person|
 |---| ---|
 |Hülle | Artur b|
-|Laser - Felix S.
-|Spionage - Sebastian
-|Triebwerke - Atrur B.
+|Laser | Felix S.|
+|Spionage | Sebastian|
+|Triebwerke | Atrur B.|
 
 |Ionen|Person|
 |---| ---|
@@ -64,8 +64,10 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 
 Ressourcenicons:
 Bildgröße 64x64 Pixel mit Hintergrund Format: PNG
-Metalle
-Kristalle - Patrick P.
-Treibstoff
+|Ressource||
+|-----|----|
+|Metalle||
+|Kristalle | Patrick P.|
+|Treibstoff||
 
 (*) Jeder der nur zwei Icons erstellt, "darf" etwaige zusätzliche Bilder erstellen. 
