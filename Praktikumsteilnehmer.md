@@ -9,6 +9,7 @@
 - Nils Baumgartner: @Jack5496
 - Artur Burghardt: @arturunios
 - Heiner Burke: @heburke
+- Artur Kaul: @ArturKaul
 - Philipp Kechlo: @pkechlo
 - Oliver Nienhüser: @onienhueser
 - Patrick Pfeiffer: @P-Pfeiffer
