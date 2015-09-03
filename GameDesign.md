@@ -131,25 +131,23 @@ Eine Nachricht besitzt einen Inhalt einen Zeitstempel und einen Absender und wir
 
 ###Reisen
 
-Man wählt für jeden Einheitstyp die Anzahl die in diesem Einheitsverband mitfliegen soll.
-Dann wählt man die Art der Reise.
-Angriff oder Handel.
-Bei einem Angriff startet ein Kampfevent beim Eintreffen der Flotte, danach fliegt sie zurück.
-Bei einem Handel werden alle Ressourcen am Ziel abgegeben und die Flotte fliegt zurück, sofern das Mutterschiff nicht das des Benutzers ist.
+- Man wählt für jeden Einheitstyp die Anzahl die in diesem Einheitsverband mitfliegen soll.
+- Dann wählt man die Art der Reise.
+  - Angriff oder Handel.
+- Bei einem Angriff startet ein Kampfevent beim Eintreffen der Flotte, danach fliegt sie zurück.
+- Bei einem Handel werden alle Ressourcen am Ziel abgegeben und die Flotte fliegt zurück, sofern das Mutterschiff nicht das des Benutzers ist.
 
-Jede Reise weiß ihren Start und ihr Ziel, sowie die Start und die Gesamtzeit.
-Jede Strecke ist eine einzelne Reise(Rückflug ist immer Handel).
-Jede Reise wird bei Start und Ziel Benutzer abgespeichert und angezeigt.
-Der Treibstoff ist nur für den Hinweg relevant.
-Der Treibstoff ist direkt nach Start der Reise verloren und blockiert nicht mehr den Lagerraum.
+- Jede Reise weiß ihren Start und ihr Ziel, sowie die Start und die Gesamtzeit.
+- Jede Strecke ist eine einzelne Reise(Rückflug ist immer Handel).
+- Jede Reise wird bei Start und Ziel Benutzer abgespeichert und angezeigt.
+- Der Treibstoff ist nur für den Hinweg relevant.
+- Der Treibstoff ist direkt nach Start der Reise verloren und blockiert nicht mehr den Lagerraum.
 
 Die Gesamtzeit berechnet sich wie folgt:
-
-V := Geschwindigkeit der langsamsten Einheit im Einheitsverband
-Zeit in Minuten = ((RangpunkteStart/RangpunkteZiel)^2)*(960/V) * Randomwert(0,8;1,2)
+- V := Geschwindigkeit der langsamsten Einheit im Einheitsverband
+- Zeit in Minuten = ((RangpunkteStart/RangpunkteZiel)^2)*(960/V) * Randomwert(0,8;1,2)
 
 Die benötigte Treibstoffmenge berechnet sich wie folgt:
-
-Treibstoffmenge in Einheiten Treibstoff = (Hüllenmaß + Frachtraummaß)*(Zeit in Stunden)
+- Treibstoffmenge in Einheiten Treibstoff = (Hüllenmaß + Frachtraummaß)*(Zeit in Stunden)
 
 
