@@ -38,7 +38,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 
 |Schiffe|||
 |---| ---| --- |
-|Raketenwerfer |Nils B.|
+|Raketenwerfer |Nils B.|![http://i.imgur.com/oCxToly.png?1](http://i.imgur.com/oCxToly.png?1)|
 |Lasergeschütze klein ||
 |Lasergeschütze groß||
 |Ionenbeschleuniger klein||
