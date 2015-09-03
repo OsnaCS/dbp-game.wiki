@@ -7,7 +7,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |---| ---|
 |Hülle | Artur b|
 |Laser | Felix S.|
-|Spionage | Sebastian|
+|Spionage | Sebastian R.|
 |Triebwerke | Atrur B.|
 |Ionen||
 |Schilde | Artur B|
@@ -45,8 +45,8 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |orb. Waffenplattform |Alex T|
 |??? | Felix S|
 |Solarpanel |Alex T|
-|Schild klein |Sebastian|
-|Schild groß |Sebastian|
+|Schild klein |Sebastian R.|
+|Schild groß |Sebastian R.|
 |Ressourcenschiff||
 |Transporter klein | Nils B|
 |Transporter groß | Felix S|
@@ -58,7 +58,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Zerstörer | Felix S|
 |Bombenteleporter|
 |EMP-Schiff|
-|mob. Schildgenerator | Sebastian|
+|mob. Schildgenerator | Sebastian R.|
 
 Ressourcenicons:
 Bildgröße 64x64 Pixel mit Hintergrund Format: PNG
