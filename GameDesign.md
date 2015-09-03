@@ -45,7 +45,7 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 - Ein Benutzer besitzt eine Tabelle mit jeder Forschung und dem aktuellen Level.
 - Ein Benutzer besitzt einen Zeitstempel der letzten Aktualisierung.
 
-### Rangliste
+## Rangliste
 
 Eine Tabelle mit allen Spielern und ihren Rangpunkten
 Ein Spieler erhält Rangpunkte durch Spielzeit oder am Ende eines Kampfes.
