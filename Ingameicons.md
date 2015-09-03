@@ -9,9 +9,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Laser | Felix S.|
 |Spionage | Sebastian|
 |Triebwerke | Atrur B.|
-
-|Ionen|Person|
-|---| ---|
+|Ionen||
 |Schilde | Artur B|
 |Pilotentraining||
 |Kinetik | Patrick P|
