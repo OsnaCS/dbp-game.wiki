@@ -65,7 +65,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 Ressourcenicons:
 Bildgröße 64x64 Pixel mit Hintergrund Format: PNG
 |Ressource||
-|---|---|
+|---| ---|
 |Metalle||
 |Kristalle | Patrick P.|
 |Treibstoff||
