@@ -14,7 +14,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Pilotentraining|![Pilot](http://i.imgur.com/Hw9gRi1.png)|
 |Kinetik |![Kinetik](http://i.imgur.com/BjokJeC.png)|
 |Pioniersausbildung |![Pionier](http://i.imgur.com/vztSkSE.png)|
-|Netzwerk |![Netzwerk](http://i.imgur.com/orQmZNV.png)|
+|Netzwerk |![Netzwerk](http://i.imgur.com/UNcxaFP.png)|
 
 |Stationen|Person|
 |---| ---|
