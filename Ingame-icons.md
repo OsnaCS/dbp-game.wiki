@@ -28,9 +28,9 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Metalllager||
 |Kristalllager||
 |Treibstofflager||
-|Metalltresor||
-|Kristalltresor||
-|Treibstofftresor||
+|Metalltresor|Maren S|
+|Kristalltresor|Maren S|
+|Treibstofftresor|Maren S|
 |Erweiterungsplattform||
 |Reparaturgebäude | Patrick P|
 
