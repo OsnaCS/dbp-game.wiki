@@ -122,10 +122,10 @@ Forschungsnutzen:
 
 ##Stationen
 
-- Ein neues Mutterschiff hat direkt alle Scanner auf Level 1, sowie den Energiegenerator.
+- Ein neues Mutterschiff hat alle Stationen auf Level 0.
 - Jedes Level einer Station belegt einen Ausbauplatz.
 - Die aktuell benutzen Ausbauplätze sind die Summe aller Stationenlevel ohne die Erweiterungsplattform.
-- Die aktuell maximalen Ausbauplätze sind 100 + Level der Erweiterungsplattform * 10
+- Die aktuell maximalen Ausbauplätze sind 100 + Level der Erweiterungsplattform * 10.
 - Sind alle Ausbauplätze belegt kann nur die Erweiterungsplattform gebaut werden.
 - Die Bauzeit wird mit jedem Level doppelt so hoch.
 - Damit gilt die Bauzeit = (Startzeit * 2^altes Level)/(1 + 0,1 * Level des Baugebäudes) 
@@ -162,22 +162,22 @@ Ressourcentresor Treibstoff|2|2|0|2|Ressourcenlager Treibstoff 4
 
 
 Stationennutzen:
-Scanner Metall : 
-Scanner Kristall : 
-Scanner Treibstoff : 
-Energiegenerator : 
-Verbrennungsgenerator : 
-Baugebäude : 
-Werft : 
-Forschungsgebäude : 
-Erweiterungsplattform : 
-Reparaturgebäude : 
-Ressourcenlager Metall : 
-Ressourcenlager Kristall : 
-Ressourcenlager Treibstoff: 
-Ressourcentresor Metall : 
-Ressourcentresor Kristall :
-Ressourcentresor Treibstoff :
+Scanner Metall : Verbraucht 2^(Level) an Energie. Erzeugt 2000 * 1,5^Level Metall pro Stunde.
+Scanner Kristall : Verbraucht 2^(Level) an Energie. Erzeugt 2000 * 1,5^Level Kristall pro Stunde.
+Scanner Treibstoff : Verbraucht 2^(Level) an Energie. Erzeugt 1000 * 1,5^Level Treibstoff pro Stunde.
+Energiegenerator : Erzeugt 2^(Level+1) an Energie. 
+Verbrennungsgenerator : Erzeugt 2^(Level+1) an Energie. Verbraucht 500 * 1,5^Level Treibstoff pro Stunde.
+Baugebäude : Erhöht Baugeschwindigkeit von Stationen um 10%.
+Werft : Erhöht Baugeschwindigkeit von Einheiten und Anlagen um 10%.
+Forschungsgebäude : Erhöht Forschungsgeschwindigkeit um 10%.
+Erweiterungsplattform : Erhöht Ausbauplätze um 10.
+Reparaturgebäude : Repariert Anlagen nach einem Kampf.
+Ressourcenlager Metall : Lagerkapazität für Metall beträgt 10000 * 2^Level. 
+Ressourcenlager Kristall : Lagerkapazität für Kristall beträgt 10000 * 2^Level.
+Ressourcenlager Treibstoff: Lagerkapazität für Treibstoff beträgt 5000 * 2^Level.
+Ressourcentresor Metall : Schützt 2000 * 2^Level Metallressourcen vor der Plünderung.
+Ressourcentresor Kristall : Schützt 2000 * 2^Level Kristallressourcen vor der Plünderung.
+Ressourcentresor Treibstoff : Schützt 1000 * 2^Level Treibstoffressourcen vor der Plünderung.
 
 ##Anlagen
 
@@ -199,7 +199,6 @@ Bsp.:
 ###Neues Mutterschiff kaufen
 
 Man erhält durch den Button im Layout bei den Schiffen direkt ohne Zeit ein neues Mutterschiff, sofern man noch nicht zu viele Mutterschiffe hat. Es werden dann die Ressourcen abgezogen. Die Kosten betragen 400 Metall und 200 Kristall. Die Kosten werden mit dem selben Faktor der Forschung(500) in der GUIAnzeige multipliziert.
- 
 
 ###Baulisten
 
@@ -229,7 +228,7 @@ Treffen die Verteidiger wird der Schaden den angreifenden Spionagesonden angerec
 
 Nun wird getestet, ob noch Spionagesonden in dem angreifenden Einheitenverband vorhanden sind, wenn ja werden diese zurückgeschickt und es wird ein Spionagebericht erstellt(siehe Spionage).
 
-####Specialphase
+####Spezialphase
 
 Diese Phase wird für beide Parteien durchgeführt und bestimmt, ob die gegnerische Partei in der Kampfphase ihren Schild erhält oder nicht.
 
