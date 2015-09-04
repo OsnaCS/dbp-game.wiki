@@ -149,9 +149,28 @@ Nun wird getestet, ob noch Spionagesonden in dem angreifenden Einheitenverband v
 
 ####Specials
 
+Diese Phase wird für beide Parteien durchgeführt und bestimmt, ob die gegnerische Partei in der Kampfphase ihren Schild erhält oder nicht.
 
+Sei X die Anzahl der eigenen EMP-Schiffe.
+Würfelt der Zufallswert unter folgende Formel, wird der gegnerische Schild außer Kraft gesetzt:
+- Schwelle = (1-1/(1+0,5*X))
 
 ####Kampf
+
+- Angreifer beginnen.
+- Es wird über jeden Einheitentyp iteriert von Stark nach schwach.
+- Die komplette Menge dieses Einheitentyps feuert nun gebündelt auf eine zufällige Zielgruppe.
+- Die Zielgruppe wird, wie folgt, berechnet:
+  - Es wird gewürfelt zwischen 0 und (1,3 - 0,01 * Level des eigenen Pilotentrainings)
+  - Wird echt größer als 1 gewürfelt, war der Schuss ein Miss.
+  - Die Chancen die jeweiligen Zielgruppen zu treffen berechnen sich mit: (Gesamtzahl der Hülle der Zielgruppe[Eiheitentyp] / Gesamtzahl der Hülle aller Einheiten). Addiert ergeben diese Chancen 1 und werden einfach hintereinandergepackt, um das jeweilige Zufallsintervall für den Zufallstrefferwert zu bestimmen.
+  - Nun wird der Gesamtschaden der schießenden Einheit von der Gesamthülle der Zielgruppe abgezogen.
+  - Solange noch Schildpunkte vorhanden sind, werden die Zielgruppen nicht wie oben berechnet, sondern es wird von 0 bis 1 auf das Schild gefeuert.
+  - Fällt durch einen Angriff das Schild auf kleiner gleich 0, feuern alle weiteren Einheitstypen für diese Runde entweder als Miss oder auf den leeren Schild und verfallen damit.
+  - Die Zielgruppenberechnung der Hüllen findet, dann erst im nächsten Zug statt.
+- Am Ende des Zugs werden die gegnerischen Einheiten Zahlen gepunktet. Obacht: Bsp.: Sollte Gesamthülle von 10 Schiffen 100 sein und der Schaden 55 ==> Es verbleiben 5 Schiffe, aber die Gesamthülle beträgt 45.
+- Sinkt eine Gesamthülle auf kleiner gleich 0 nach Abzug des Schadens verfällt der restliche Schaden und kann damit einfach ignoriert werden.
+- Da erst am Ende des Zugs die Einheiten zahlen geupdatet werden und nur der Gesamthüllenwert aktuell ist, ist es möglich mit einer Gruppe auf eine schon zerstörte Zielgruppe zu schießen, dieser Schaden verfällt dann komplett.
 
 ###Handel
 
