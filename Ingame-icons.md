@@ -39,8 +39,8 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Raketenwerfer |![Raketenwerfer](http://i.imgur.com/y3vHQ0W.png)|
 |Lasergeschütze klein |![Laser](http://i.imgur.com/5mcNdvD.png)|
 |Lasergeschütze groß|![Laser](http://i.imgur.com/5mcNdvD.png)|
-|Ionenbeschleuniger klein|![Ionen]http://i.imgur.com/Z1LLJiD.png|
-|Ionenbeschleuniger groß|![Ionen]http://i.imgur.com/Z1LLJiD.png|
+|Ionenbeschleuniger klein|![Ionen](http://i.imgur.com/Z1LLJiD.png)|
+|Ionenbeschleuniger groß|![Ionen](http://i.imgur.com/Z1LLJiD.png)|
 |Massenbeschleuniger|![Kinetik](http://i.imgur.com/uzTB8uM.png)|
 |orb. Waffenplattform |![Waffenplatform](http://i.imgur.com/1lEeSyB.png)|
 |??? | Felix S|
