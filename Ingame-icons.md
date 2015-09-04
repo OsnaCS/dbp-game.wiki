@@ -1,6 +1,3 @@
-Fehlend: 315
-
-
 BildICONS:
 
 Ressourcen:10X
