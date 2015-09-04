@@ -119,13 +119,45 @@ Netzwerk|4|0|160|100|12|Spionage 12|/
 
 ###Kampfsystem
 
+####Spionagephase
+
+
+
 ###Handel
 
+Dieser Reiter führt zu einem Automatischen Ressourcen Converter.
+Der Server würfelt einmal am Tag alle relevanten zufälligen Werte aus. Diese gelten dann für alle Spieler gleich. Es gibt für jede Ressource einen Zufallswert zwischen 0,3 und 0,9.
+
+Man wählt die Ressource, die man verkaufen will, dann werden werden die Umrechnungsfaktoren, wie folgt berechnet:
+- Die zu verkaufende Ressource wird mit ihren Zufallswert multipliziert. 
+- Die anderen Ressourcenwerte behalten ihren Wert(Metall = 1; Kristall = 2; Treibstoff = 4;).
+- Die Formel für die zu erhaltene Ressourcen Menge ist:
+  - Erhaltene Ressourcen = Verkaufte Ressourcen * (Wert zu verkaufender Ressourcen/Wert zu kaufender Ressourcen)
+
+Bsp.: Kristall wird verkauft. Zufallswerte für Metall, Kristall und Treibstoff sind 1/0,4;1/0,5;1/0,6.
+
+Resultierende Werte sind: Metall bleibt bei 1; Kristall wird zu 1; Treibstoff bleibt bei 4.
+Damit erhält man entweder Treibstoff im Verhältnis 4(Verkauf):1(Kauf) oder Metall im Verhältnis 1:1.
+
+Die Berechnung sieht dann so aus für Treibstoff:
+- Treibstoff gekauft = Kristall verkauft * (2*0,5[Kristallwert nach Zufall]/4[Treibstoffwert]) 
+Die Berechnung sieht dann so aus für Metall:
+- Metall gekauft = Kristall verkauft * (2*0,5[Kristallallwert nach Zufall]/1[Metallwert]) 
+ 
 ###Nachrichten
 
 Eine Nachricht besitzt einen Inhalt einen Zeitstempel und einen Absender und wird beim Empfänger gespeichert.
 
 ###Spionage
+
+-Spionage wird von einem Kampfevent ausgelöst, sofern die Verteidigende Flotte nicht alle angreifenden Spionagesonden zerstört hat.
+- Wird also nun ein Spionageevent ausgelöst erhält der Spionierende Benutzer eine Nachricht mit dem Spionagebericht. Dieser ist abhängig vom Spionagelevel des Spionierenden. 
+
+|Spionagelevel|Inhalt des Berichts|
+|---|---|
+2 | Es erscheinen nur die summierte Gesamtzahl der Einheiten und Anlagen und die summierte Gesamtzahl der Ressourcen.
+8| Nun wird vom Typ unterschieden. Man erfährt die einzelnen Ressourcenwerte und die einzelnen Anzahlen eines jeden Typs der verteidigenden Anlagen und Einheiten.
+16| Nun erfährt man zusätzlich die Level jeder Forschung des Verteidigers.
 
 ###Expeditionen
 
@@ -146,11 +178,10 @@ Ressourcen|0,4-0,8|Es werden zufällig 30%-200% nur vom Lagerraum der speziellen
 Bergen|0,8-1,0|Man bekommt gefundene Einheiten. Es wird für jede Einheit zufällig gewürfelt, welche man bekommt. Es wird der Wert der gefundenen Einheiten aufsummiert und man hört auf mit dem Würfeln, sobald 10% des Einheitswertes der Expeditionsflotte überschritten werden.
 
 Bergen:
-Mit 10% Chance bekommt man einen Kreuzer(Wert 100).
-Mit 20% Chance bekommt man eine Fregatte(Wert 40).
-Mit 30% Chance bekommt man einen mobiler Schildgenerator(Wert 8).
-Mit 40% Chance bekommt man einen Jäger(Wert 4).
-
+- Mit 10% Chance bekommt man einen Kreuzer(Wert 100).
+- Mit 20% Chance bekommt man eine Fregatte(Wert 40).
+- Mit 30% Chance bekommt man einen mobiler Schildgenerator(Wert 8).
+- Mit 40% Chance bekommt man einen Jäger(Wert 4).
 
 ###Reisen
 
@@ -172,4 +203,3 @@ Die Gesamtzeit berechnet sich wie folgt:
 
 Die benötigte Treibstoffmenge berechnet sich wie folgt:
 - Treibstoffmenge in Einheiten Treibstoff = (Hüllenmaß + Frachtraummaß)*(Zeit in Stunden)
-
