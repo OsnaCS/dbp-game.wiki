@@ -36,17 +36,17 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 
 |Anlagen|||
 |---| ---| --- |
-|Raketenwerfer |Nils B.|![http://i.imgur.com/oCxToly.png?1](http://i.imgur.com/oCxToly.png?1) ![http://i.imgur.com/f57u9Cn.png?1](http://i.imgur.com/f57u9Cn.png?1)|
-|Lasergeschütze klein ||
-|Lasergeschütze groß||
-|Ionenbeschleuniger klein||
-|Ionenbeschleuniger groß||
-|Massenbeschleuniger||
-|orb. Waffenplattform |Alex T|
+|Raketenwerfer |Nils B.|http://i.imgur.com/y3vHQ0W.png|
+|Lasergeschütze klein |http://i.imgur.com/5mcNdvD.png|
+|Lasergeschütze groß|http://i.imgur.com/5mcNdvD.png|
+|Ionenbeschleuniger klein|http://i.imgur.com/Z1LLJiD.png|
+|Ionenbeschleuniger groß|http://i.imgur.com/Z1LLJiD.png|
+|Massenbeschleuniger|http://i.imgur.com/uzTB8uM.png|
+|orb. Waffenplattform |Alex T|http://i.imgur.com/1lEeSyB.png|
 |??? | Felix S|
-|Solarpanel |Alex T|
-|Schild klein |Sebastian R.|
-|Schild groß |Sebastian R.|
+|Solarpanel |Alex T|http://i.imgur.com/NkLixLg.png|
+|Schild klein |Sebastian R.|http://i.imgur.com/WjWdOXC.png|
+|Schild groß |Sebastian R.|http://i.imgur.com/m4PzlgM.png|
 
 |Einheiten|||
 |---| ---| --- |
