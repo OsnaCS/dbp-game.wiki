@@ -65,7 +65,7 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 ##Forschung
 
 - Die Forschungszeit wird mit jedem Level doppelt so hoch.
-- Damit gilt die Forschungszeit = (Startzeit*2^altes Level)/(1 + 0,1 * Level des Forschungsgebäudes) 
+- Damit gilt die Forschungszeit = (Startzeit * 2^altes Level)/(1 + 0,1 * Level des Forschungsgebäudes) 
 - Jede Forschung kann unendlich hoch gelevelt werden nur drei Forschungen besitzen einen Maximalwert:
   - Pilotentraining Max. Wert = 20
   - Pionierausbildung Max. Wert = 6
@@ -149,7 +149,7 @@ Man erhält durch den Button im Layout bei den Schiffen direkt ohne Zeit ein neu
 - Wenn noch kein anderes Mutterschiff an dieser Forschung forscht wird der Auftrag ordnungsgemäß mit der definierten Forschungszeit erstellt. 
 - Wenn schon ein anderes Mutterschiff daran forscht und Netzwerk hoch genug ist, wird der Auftrag erstellt. Er kostet nun aber nichts.
 - Man berechnet die verbleibende Zeit anhand des Startzeitstempels und der aktuellen Zeit. 
-- Die neue verbleibende Zeit = (alte verbleibende Zeit / alte Gesamtzeit)*(Startzeit*2^altes Level)/(1 + 0,1 * Summierte Level aller Forschungsgebäude, die diese Forschung betreiben) 
+- Die neue verbleibende Zeit = (alte verbleibende Zeit / alte Gesamtzeit) * (Startzeit * 2^altes Level)/(1 + 0,1 * Summierte Level aller Forschungsgebäude, die diese Forschung betreiben) 
 - Die neue Gesamtzeit ist die neu ausgerechnete verbleibende Zeit plus Differenz zwischen des Startzeitstempels und der aktuellen Zeit.
 
 ###Kampfsystem
