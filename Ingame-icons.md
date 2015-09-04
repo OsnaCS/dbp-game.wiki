@@ -65,6 +65,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 
 |Ressourcen||
 |---| ---|
-|Metalle||
-|Kristalle | Patrick P.|
-|Treibstoff||
+|Metalle|![Metall](http://i.imgur.com/JiN52Mw.png)|
+|Kristalle |![Kristall](http://i.imgur.com/ToMab8W.png)|
+|Treibstoff|![Treibstoff](http://i.imgur.com/RBxUS7V.png)|
+|Zeit|![Zeit](http://i.imgur.com/hsRZu70.png)|
