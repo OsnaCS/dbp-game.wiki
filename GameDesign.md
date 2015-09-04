@@ -172,6 +172,28 @@ Würfelt der Zufallswert unter folgende Formel, wird der gegnerische Schild auß
 - Sinkt eine Gesamthülle auf kleiner gleich 0 nach Abzug des Schadens verfällt der restliche Schaden und kann damit einfach ignoriert werden.
 - Da erst am Ende des Zugs die Einheiten zahlen geupdatet werden und nur der Gesamthüllenwert aktuell ist, ist es möglich mit einer Gruppe auf eine schon zerstörte Zielgruppe zu schießen, dieser Schaden verfällt dann komplett.
 
+Der Gesamtschaden eines schießenden Einheitstyps berechnet sich wie folgt:
+- Anzahl der Einheiten * Angriffspunkte * (1 + 0,1 * Level der Waffenforschung des Einheitentyps)
+- Dieser Wert wird mit einem Faktor multipliziert, sofern die angreifende Waffenart eine Stärke gegen die Verteidigung hat.
+
+Zugehörige Waffentypen sind bei den Schiffen hinterlegt.
+
+- Laserwaffen haben als Faktor 1,5 auf Schaden gegen Hülle.
+- Innenwaffen haben als Faktor 1,5 auf Schaden gegen Schild.
+- Der Bomber hat als Faktor 10 auf Schaden gegen Anlagen.
+- Der Bombenteleporter hat als Faktor 1000 auf Schaden gegen Orbital Plattformen.
+
+Die Gesamthülle eines Einheitstyps berechnet sich wie folgt:
+- Anzahl der Einheiten * Hüllenpunkte * (1 + 0,1 * Level der Hüllenforschung)
+
+Der Gesamtschild eines Einheitstyps berechnet sich wie folgt:
+- Anzahl der Einheiten * Schildpunkte * (1 + 0,1 * Level der Schildforschung)
+
+Schildpunkte der Einheiten, die ein Schild erzeugen:
+- Der kleine Schild besitzt 100 Schildpunkte.
+- Der grosse Schild besitzt 500 Schildpunkte.
+- Der mobile Schild besitzt   5 Schildpunkte.
+
 ###Handel
 
 Dieser Reiter führt zu einem Automatischen Ressourcen Converter.
