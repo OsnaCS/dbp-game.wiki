@@ -18,29 +18,29 @@ Eventnachrichten: 5XXX
 
 |ID|Einheiten|Tooltipp|
 |---| ---| ---|
-|3001|Raketenwerfer| Standardverteidigungseinheit, Raketenbasierend|
-|3002|Spionagedrohne| dienen zur Spionage anderer Spieler|
-|3003|mobiler Schild| dienen zur Schildverteidigung der eigenen Flotte|
-|3004|kleiner Schild| dienen zur Schildverteidigung des Mutterschiffes|
-|3005|großer Schild| dienen zur Schildverteidigung des Mutterschiffes|
-|3006|EMP-Schiff| dienen zur Ausschaltung gegnerischer Schilde, offensive Einheit, ionenbasierend|
-|3007|Bombenteleporter| offensive Einheit, effektiv gegen orbitale Waffenplattform(1000facher Schaden)|
-|3008|kleiner Transporter| dienen zum Transport von Ressourcen|
-|3009|großer Transporter| dienen zum Transport von Ressourcen|
-|3010|Ressourcenschiff| dienen zur Erforschung des unbekannten Weltraumes|
-|3011|Jäger| offensive Einheit, laserbasierend|
-|3012|Fregatte| offensive Einheit, laserbasierend|
-|3013|Kreuzer| offensive Einheit, ionenbasierend|
-|3014|Zerstörer| offensive Einheit, kinetikbasierend|
-|3015|Bomber| offensive Einheit, effektiv gegen Anlagen(+900%), kinetikbasieren|
-|3016|Solarpanel| dienen zur Energiegewinnung|
-|3017|kleines Lasergeschütz| defensive Einheit, laserbasierend|
-|3018|großes Lasergeschütz| defensive Einheit, laserbasierend|
-|3019|kleiner Ionenbeschleuniger| defensive Einheit, ionenbasierend|
-|3020|großer Ionenbeschleuniger| defensive Einheit, ionenbasierend|
-|3021|Massenbeschleuniger| defensive Einheit, kinetikbasierend|
-|3022|orbitale Waffenplattform| defensive Einheit, kinetikbasierend|
-|3023|Geheimwaffe|???|
+|3001|Spionagedrohne| dienen zur Spionage anderer Spieler|
+|3002|mobiler Schild| dienen zur Schildverteidigung der eigenen Flotte|
+|3003|EMP-Schiff| dienen zur Ausschaltung gegnerischer Schilde, offensive Einheit, ionenbasierend|
+|3004|Bombenteleporter| offensive Einheit, effektiv gegen orbitale Waffenplattform(1000facher Schaden)|
+|3005|kleiner Transporter| dienen zum Transport von Ressourcen|
+|3006|großer Transporter| dienen zum Transport von Ressourcen|
+|3007|Ressourcenschiff| dienen zur Erforschung des unbekannten Weltraumes|
+|3008|Jäger| offensive Einheit, laserbasierend|
+|3009|Fregatte| offensive Einheit, laserbasierend|
+|3010|Kreuzer| offensive Einheit, ionenbasierend|
+|3011|Zerstörer| offensive Einheit, kinetikbasierend|
+|3012|Bomber| offensive Einheit, effektiv gegen Anlagen(10facher Schaden), kinetikbasieren|
+|3013|Solarpanel| dienen zur Energiegewinnung|
+|3014|Raketenwerfer| Standardverteidigungseinheit, Raketenbasierend|
+|3015|kleines Lasergeschütz| defensive Einheit, laserbasierend|
+|3016|großes Lasergeschütz| defensive Einheit, laserbasierend|
+|3017|kleiner Ionenbeschleuniger| defensive Einheit, ionenbasierend|
+|3018|großer Ionenbeschleuniger| defensive Einheit, ionenbasierend|
+|3019|Massenbeschleuniger| defensive Einheit, kinetikbasierend|
+|3020|orbitale Waffenplattform| defensive Einheit, kinetikbasierend|
+|3021|Geheimwaffe|???|
+|3022|kleiner Schild| dienen zur Schildverteidigung des Mutterschiffes|
+|3023|großer Schild| dienen zur Schildverteidigung des Mutterschiffes|
 
 die verschiedenen Angriffs-, Hüllen-, etc. Werte müssen in die Tooltipps ergänzt werden(weitere Wiki-Seite folgt).
 
