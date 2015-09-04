@@ -1,71 +1,78 @@
-Jeder sollte 2-3(*) Icons (Bilder) für das Spiel erstellen suchen
-Tipps:
--Zeichenqualität egal, Blender rendering oder Space Engineers Screenshots(eigene Kreation)
-Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
+Fehlend: 315
 
-|Forschung|Bild|
-|---| ---|
-|Hülle |![Hülle](http://i.imgur.com/h1MSKms.png)|
-|Laser |![Laser](http://i.imgur.com/Qc9zrRD.png)|
-|Spionage |![Spionage](http://i.imgur.com/Syu9zSf.png)|
-|Triebwerke |![Triebwerke](http://i.imgur.com/38OX6ms.png)|
-|Ionen|![Ion](http://i.imgur.com/ZKzFXR3.png)|
-|Schilde |![Schild](http://i.imgur.com/Y6nGYWO.png)|
-|Pilotentraining|![Pilot](http://i.imgur.com/Hw9gRi1.png)|
-|Kinetik |![Kinetik](http://i.imgur.com/BjokJeC.png)|
-|Pioniersausbildung |![Pionier](http://i.imgur.com/vztSkSE.png)|
-|Netzwerk |![Netzwerk](http://i.imgur.com/UNcxaFP.png)|
 
-|Stationen|Bild|
-|---| ---|
-|Metallscanner|![Metall1](http://i.imgur.com/07GqvwV.png)|
-|Kristallscanner|![Kristallkollektor](http://i.imgur.com/JscTLiX.png)|
-|Treibstoffscanner|![Treibstoff1](http://i.imgur.com/cMEMERz.png)|
-|Baugebäude|![Bau](http://i.imgur.com/TGlvXAA.png)
-|Werft|![Werft](http://i.imgur.com/j8qbv6c.png)|
-|Energiegenerator |![Energie1](http://i.imgur.com/3hm9U9f.png)|
-|Verbrennungsgenerator |![Verbenngen](http://i.imgur.com/NFUjS85.png)|
-|Metalllager|![Metall2](http://i.imgur.com/2gbepW7.png)|
-|Kristalllager|![Kristall2](http://i.imgur.com/UgcblgS.png)|
-|Treibstofflager|![Treibstoff2](http://i.imgur.com/JlGM7W2.png)|
-|Metalltresor|![Metall3](http://i.imgur.com/NTQMUtl.png)|
-|Kristalltresor|![Kristall3](http://i.imgur.com/FApiOle.png)|
-|Treibstofftresor|![TReibstoff3](http://i.imgur.com/jQzTAQH.png)|
-|Erweiterungsplattform|![EWP](http://i.imgur.com/AS4Nplq.png)|
-|Reparaturgebäude |![SalvageYard](http://i.imgur.com/CmP4lpw.png)|
+BildICONS:
 
-|Anlagen|Bild|
+Ressourcen:10X
+Forschungen:20X
+Stationen:3XX
+Anlagen:4XX
+Einheiten:5XX
+
+|ID|Ressourcen|Bild|
+|---|---| ---|
+|100|Metalle|![Metall](http://i.imgur.com/JiN52Mw.png)|
+|101|Kristalle |![Kristall](http://i.imgur.com/ToMab8W.png)|
+|102|Treibstoff|![Treibstoff](http://i.imgur.com/RBxUS7V.png)|
+|103|Zeit|![Zeit](http://i.imgur.com/hsRZu70.png)|
+
+|ID|Forschung|Bild|
+|---|---| ---|
+|200|Hülle |![Hülle](http://i.imgur.com/h1MSKms.png)|
+|201|Laser |![Laser](http://i.imgur.com/Qc9zrRD.png)|
+|202|Spionage |![Spionage](http://i.imgur.com/Syu9zSf.png)|
+|203|Triebwerke |![Triebwerke](http://i.imgur.com/38OX6ms.png)|
+|204|Ionen|![Ion](http://i.imgur.com/ZKzFXR3.png)|
+|205|Schilde |![Schild](http://i.imgur.com/Y6nGYWO.png)|
+|206|Pilotentraining|![Pilot](http://i.imgur.com/Hw9gRi1.png)|
+|207|Kinetik |![Kinetik](http://i.imgur.com/BjokJeC.png)|
+|208|Pioniersausbildung |![Pionier](http://i.imgur.com/vztSkSE.png)|
+|209|Netzwerk |![Netzwerk](http://i.imgur.com/UNcxaFP.png)|
+
+|ID|Stationen|Bild|
+|---|---| ---|
+|300|Metallscanner|![Metall1](http://i.imgur.com/07GqvwV.png)|
+|301|Kristallscanner|![Kristallkollektor](http://i.imgur.com/JscTLiX.png)|
+|302|Treibstoffscanner|![Treibstoff1](http://i.imgur.com/cMEMERz.png)|
+|303|Baugebäude|![Bau](http://i.imgur.com/TGlvXAA.png)
+|304|Werft|![Werft](http://i.imgur.com/j8qbv6c.png)|
+|305|Energiegenerator |![Energie1](http://i.imgur.com/3hm9U9f.png)|
+|306|Verbrennungsgenerator |![Verbenngen](http://i.imgur.com/NFUjS85.png)|
+|307|Metalllager|![Metall2](http://i.imgur.com/2gbepW7.png)|
+|308|Kristalllager|![Kristall2](http://i.imgur.com/UgcblgS.png)|
+|309|Treibstofflager|![Treibstoff2](http://i.imgur.com/JlGM7W2.png)|
+|310|Metalltresor|![Metall3](http://i.imgur.com/NTQMUtl.png)|
+|311|Kristalltresor|![Kristall3](http://i.imgur.com/FApiOle.png)|
+|312|Treibstofftresor|![TReibstoff3](http://i.imgur.com/jQzTAQH.png)|
+|313|Erweiterungsplattform|![EWP](http://i.imgur.com/AS4Nplq.png)|
+|314|Reparaturgebäude |![SalvageYard](http://i.imgur.com/CmP4lpw.png)|
+|315|Forschungsgebäude|![Forschung](http://i.imgur.com/6HLcenB.png)|
+
+|ID|Anlagen|Bild|
 |---| ---| --- |
-|Raketenwerfer |![Raketenwerfer](http://i.imgur.com/y3vHQ0W.png)|
-|Lasergeschütze klein |![Laser](http://i.imgur.com/5mcNdvD.png)|
-|Lasergeschütze groß|![Laser](http://i.imgur.com/5mcNdvD.png)|
-|Ionenbeschleuniger klein|![Ionen](http://i.imgur.com/Z1LLJiD.png)|
-|Ionenbeschleuniger groß|![Ionen](http://i.imgur.com/Z1LLJiD.png)|
-|Massenbeschleuniger|![Kinetik](http://i.imgur.com/uzTB8uM.png)|
-|orb. Waffenplattform |![Waffenplatform](http://i.imgur.com/1lEeSyB.png)|
-|??? | Felix S|
-|Solarpanel |![Solarpanel](http://i.imgur.com/NkLixLg.png)|
-|Schild klein |![Schild1](http://i.imgur.com/WjWdOXC.png)|
-|Schild groß |![Schild2](http://i.imgur.com/m4PzlgM.png)|
+|400|Raketenwerfer |![Raketenwerfer](http://i.imgur.com/y3vHQ0W.png)|
+|401|Lasergeschütze klein |![Laser](http://i.imgur.com/5mcNdvD.png)|
+|402|Lasergeschütze groß|![Laser](http://i.imgur.com/5mcNdvD.png)|
+|403|Ionenbeschleuniger klein|![Ionen](http://i.imgur.com/Z1LLJiD.png)|
+|404|??? | Felix S|
+|405|Ionenbeschleuniger groß|![Ionen](http://i.imgur.com/Z1LLJiD.png)|
+|406|Massenbeschleuniger|![Kinetik](http://i.imgur.com/uzTB8uM.png)|
+|407|orb. Waffenplattform |![Waffenplatform](http://i.imgur.com/1lEeSyB.png)|
+|408|Solarpanel |![Solarpanel](http://i.imgur.com/NkLixLg.png)|
+|409|Schild klein |![Schild1](http://i.imgur.com/WjWdOXC.png)|
+|410|Schild groß |![Schild2](http://i.imgur.com/m4PzlgM.png)|
 
-|Einheiten|Bild|
+|ID|Einheiten|Bild|
 |---| ---| --- |
-|Ressourcenschiff||
-|Transporter klein | Nils B|
-|Transporter groß | Felix S|
-|Spionagedrohne||
-|Jäger| Alex T|
-|Fregatte||
-|Kreuzer||
-|Bomber||
-|Zerstörer | Felix S|
-|Bombenteleporter|
-|EMP-Schiff|
-|mob. Schildgenerator | Sebastian R.|
-
-|Ressourcen|Bild|
-|---| ---|
-|Metalle|![Metall](http://i.imgur.com/JiN52Mw.png)|
-|Kristalle |![Kristall](http://i.imgur.com/ToMab8W.png)|
-|Treibstoff|![Treibstoff](http://i.imgur.com/RBxUS7V.png)|
-|Zeit|![Zeit](http://i.imgur.com/hsRZu70.png)|
+|500|Ressourcenschiff||
+|501|Transporter klein | Nils B|
+|502|Transporter groß | Felix S|
+|503|Spionagedrohne||
+|504|Jäger| Alex T|
+|505|Fregatte||
+|506|Kreuzer||
+|507|Bomber||
+|508|Zerstörer | Felix S|
+|509|Bombenteleporter|
+|510|EMP-Schiff|
+|512|mob. Schildgenerator | Sebastian R.|
