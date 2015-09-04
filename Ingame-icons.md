@@ -3,7 +3,7 @@ Tipps:
 -Zeichenqualität egal, Blender rendering oder Space Engineers Screenshots(eigene Kreation)
 Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 
-|Forschung:|Person|
+|Forschung|Bild|
 |---| ---|
 |Hülle |![Hülle](http://i.imgur.com/h1MSKms.png)|
 |Laser |![Laser](http://i.imgur.com/Qc9zrRD.png)|
@@ -16,25 +16,25 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Pioniersausbildung |![Pionier](http://i.imgur.com/vztSkSE.png)|
 |Netzwerk |![Netzwerk](http://i.imgur.com/UNcxaFP.png)|
 
-|Stationen|Person|
+|Stationen|Bild|
 |---| ---|
-|Metallscanner||
-|Kristallscanner|
-|Treibstoffscanner|
-|Baugebäude| Nils B|
-|Werft| Nils B|
-|Energiegenerator | Patrick P|
-|Verbrennungsgenerator|
-|Metalllager||
-|Kristalllager||
-|Treibstofflager||
-|Metalltresor|Maren S|
-|Kristalltresor|Maren S|
-|Treibstofftresor|Maren S|
-|Erweiterungsplattform||
-|Reparaturgebäude | Patrick P|
+|Metallscanner|![Metall1](http://i.imgur.com/07GqvwV.png)|
+|Kristallscanner|![Kristallkollektor](http://i.imgur.com/JscTLiX.png)|
+|Treibstoffscanner|![Treibstoff1](http://i.imgur.com/cMEMERz.png)|
+|Baugebäude|![Bau](http://i.imgur.com/TGlvXAA.png)
+|Werft|![Werft](http://i.imgur.com/j8qbv6c.png)|
+|Energiegenerator |![Energie1](http://i.imgur.com/3hm9U9f.png)|
+|Verbrennungsgenerator |![Verbenngen](http://i.imgur.com/NFUjS85.png)|
+|Metalllager|![Metall2](http://i.imgur.com/2gbepW7.png)|
+|Kristalllager|![Kristall2](http://i.imgur.com/UgcblgS.png)|
+|Treibstofflager|![Treibstoff2](http://i.imgur.com/JlGM7W2.png)|
+|Metalltresor|![Metall3](http://i.imgur.com/NTQMUtl.png)|
+|Kristalltresor|![Kristall3](http://i.imgur.com/FApiOle.png)|
+|Treibstofftresor|![TReibstoff3](http://i.imgur.com/jQzTAQH.png)|
+|Erweiterungsplattform|![EWP](http://i.imgur.com/AS4Nplq.png)|
+|Reparaturgebäude |![SalvageYard](http://i.imgur.com/CmP4lpw.png)|
 
-|Anlagen|||
+|Anlagen|Bild|
 |---| ---| --- |
 |Raketenwerfer |![Raketenwerfer](http://i.imgur.com/y3vHQ0W.png)|
 |Lasergeschütze klein |![Laser](http://i.imgur.com/5mcNdvD.png)|
@@ -48,7 +48,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Schild klein |![Schild1](http://i.imgur.com/WjWdOXC.png)|
 |Schild groß |![Schild2](http://i.imgur.com/m4PzlgM.png)|
 
-|Einheiten|||
+|Einheiten|Bild|
 |---| ---| --- |
 |Ressourcenschiff||
 |Transporter klein | Nils B|
@@ -63,7 +63,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |EMP-Schiff|
 |mob. Schildgenerator | Sebastian R.|
 
-|Ressourcen||
+|Ressourcen|Bild|
 |---| ---|
 |Metalle|![Metall](http://i.imgur.com/JiN52Mw.png)|
 |Kristalle |![Kristall](http://i.imgur.com/ToMab8W.png)|
