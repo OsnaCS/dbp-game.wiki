@@ -72,12 +72,12 @@ Einheiten:5XX
 |500|Ressourcenschiff|![Res.](http://i.imgur.com/xSvUlSD.png)|
 |501|Transporter klein | ![T-klein](http://i.imgur.com/nDKxotX.png)|
 |502|Transporter groß | ![T-groß](http://i.imgur.com/xdsSlqa.png)|
-|503|Spionagedrohne||
-|504|Jäger| Alex T|
-|505|Fregatte||
-|506|Kreuzer||
-|507|Bomber||
-|508|Zerstörer | Felix S|
-|509|Bombenteleporter|
-|510|EMP-Schiff|
-|512|mob. Schildgenerator | Sebastian R.|
+|503|Spionagedrohne|![Spio](http://i.imgur.com/DaQFQON.png)|
+|504|Jäger|![Jäger](http://i.imgur.com/cFHmoRr.png)|
+|505|Fregatte|![Fregatte](http://i.imgur.com/ekfNQLL.png)|
+|506|Kreuzer|![Kreuzer](http://i.imgur.com/3VrdYD6.png)|
+|507|Bomber|![Bomber](http://i.imgur.com/1zW5vcH.png)|
+|508|Zerstörer |![Zerstörer](http://i.imgur.com/WwnP9Vq.png)|
+|509|Bombenteleporter|![Bombe](http://i.imgur.com/C1Ty430.png)|
+|510|EMP-Schiff|![EMP](http://i.imgur.com/v3Wfpcw.png)|
+|512|mob. Schildgenerator |![mobS](http://i.imgur.com/Yz35h5A.png)|
