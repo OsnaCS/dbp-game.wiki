@@ -34,7 +34,7 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Erweiterungsplattform||
 |Reparaturgebäude | Patrick P|
 
-|Schiffe|||
+|Anlagen|||
 |---| ---| --- |
 |Raketenwerfer |Nils B.|![http://i.imgur.com/oCxToly.png?1](http://i.imgur.com/oCxToly.png?1) ![http://i.imgur.com/f57u9Cn.png?1](http://i.imgur.com/f57u9Cn.png?1)|
 |Lasergeschütze klein ||
@@ -47,6 +47,9 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Solarpanel |Alex T|
 |Schild klein |Sebastian R.|
 |Schild groß |Sebastian R.|
+
+|Einheiten|||
+|---| ---| --- |
 |Ressourcenschiff||
 |Transporter klein | Nils B|
 |Transporter groß | Felix S|
@@ -60,13 +63,8 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |EMP-Schiff|
 |mob. Schildgenerator | Sebastian R.|
 
-Ressourcenicons:
-Bildgröße 64x64 Pixel mit Hintergrund Format: PNG
-
-|Ressource||
+|Ressourcen||
 |---| ---|
 |Metalle||
 |Kristalle | Patrick P.|
 |Treibstoff||
-
-(*) Jeder der nur zwei Icons erstellt, "darf" etwaige zusätzliche Bilder erstellen. 
