@@ -75,18 +75,18 @@ Die Startzeiten sind unterteilt in 4 Tiers.
 
 Die Forschungskosten werden mit einem Faktor von 500 multipliziert.
 
-|Forschung|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Forschungsgebäude- vorrausetzung|Forschungs- vorraussetzung I|Forschungs- vorraussetzung II|
-|---|---|---|---|---|---|---|
-Hüllen|10|0|0|2|/|/
-Laser|4|3|0|2|/|/
-Spionage|0|3|1|2|/|/
-Triebwerk|8|0|3|4|Hüllen 4|/
-Ionen|4|8|0|6|Laser 10|/
-Schild|0|6|2|8|Hüllen 10|Ionen 2
-Pilotentraining|20|0|5|8|Triebwerk 4|/
-Kinetik|20|10|0|10|Ionen 10|/
-Pioniersausbildung|320|0|100|12|Pilotentraining 8|/
-Netzwerk|0|160|100|12|Spionage 12|/
+|Forschung|Tier|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Forschungsgebäude- vorrausetzung|Forschungs- vorraussetzung I|Forschungs- vorraussetzung II|
+|---|---|---|---|---|---|---|---|
+Hüllen|1|10|0|0|2|/|/
+Laser|1|4|3|0|2|/|/
+Spionage|1|0|3|1|2|/|/
+Triebwerk|2|8|0|3|4|Hüllen 4|/
+Ionen|2|4|8|0|6|Laser 10|/
+Schild|2|0|6|2|8|Hüllen 10|Ionen 2
+Pilotentraining|3|20|0|5|8|Triebwerk 4|/
+Kinetik|3|20|10|0|10|Ionen 10|/
+Pioniersausbildung|4|320|0|100|12|Pilotentraining 8|/
+Netzwerk|4|0|160|100|12|Spionage 12|/
 
 ##Mutterschiffe
 
