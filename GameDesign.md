@@ -65,7 +65,7 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 
 - Die Forschungszeit wird mit jedem Level doppelt so hoch.
 - Jede Forschung kann unendlich hoch gelevelt werden nur drei Forschungen besitzen einen Maximalwert:
-  -  Pilotentraining Max. Wert = 20
+  - Pilotentraining Max. Wert = 20
   - Pionierausbildung Max. Wert = 6
   - Netzwerk Max. Wert = 8
 
@@ -92,6 +92,18 @@ Pilotentraining|3|20|0|5|8|Triebwerk 4|/
 Kinetik|3|20|10|0|10|Ionen 10|/
 Pioniersausbildung|4|320|0|100|12|Pilotentraining 8|/
 Netzwerk|4|0|160|100|12|Spionage 12|/
+
+Forschungsnutzen:
+- Hüllen : Alle Einheiten und Anlagen erhalten pro Hüllenlevel 10% mehr Hülle.
+- Laser : Alle Einheiten und Anlagen erhalten pro Laserlevel 10% mehr Schaden, wenn diese Laserwaffen benutzen.
+- Spionage : Spionagechancen werden besser.
+- Triebwerk : Treibstoffverbrauch wird pro Triebwerklevel um 10% reduziert.
+- Ionen : Alle Einheiten und Anlagen erhalten pro Ionenlevel 10% mehr Schaden, wenn diese Ionenwaffen benutzen.
+- Schild : Alle Einheiten und Anlagen erhalten pro Schildlevel 10% mehr Schild.
+- Pilotentraining : Misstrefferchance wird pro Pilotentraininglevel um 1% von 30% reduziert.
+- Kinetik : Alle Einheiten und Anlagen erhalten pro Kinetiklevel 10% mehr Schaden, wenn diese Kinetikwaffen benutzen.
+- Pioniersausbildung : Erhöht pro Level die maximale Anzahl der Mutterschiffe um 1.
+- Netzwerk : Ermöglicht mit 1 + Netzwerklevel vielen Mutterschiffen an derselben Forschung zu forschen.
 
 ##Mutterschiffe
 
@@ -220,4 +232,4 @@ Die Gesamtzeit berechnet sich wie folgt:
 - Zeit in Minuten = ((RangpunkteStart/RangpunkteZiel)^2)*(960/V) * Randomwert(0,8;1,2)
 
 Die benötigte Treibstoffmenge berechnet sich wie folgt:
-- Treibstoffmenge in Einheiten Treibstoff = (Hüllenmaß + Frachtraummaß)*(Zeit in Stunden)
+- Treibstoffmenge in Einheiten Treibstoff = (Hüllenmaß + Frachtraummaß)*(Zeit in Stunden)/(1+0,1 * Triebwerksforschungslevel)
