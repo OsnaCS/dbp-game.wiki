@@ -119,6 +119,11 @@ Forschungsnutzen:
 ##Management
 
 - Anzeige der Energiestationsauslastungen und einem Slider zur Anpassung dieser Werte.
+- Energie kann erzeugt werden von dem Energiegenerator, dem Verbrennungsgenerator und dem Solarpanel.
+- Energie wird verbraucht von den Scannern.
+- Energie wird nicht gesammelt sondern, das gesamte erzeugen von Energie ist der Maximalwert für den Energieverbrauch.
+- Wenn mehr verbraucht wird als erzeugt, dann wird mit dem Kehrwert als Faktor die Ressourcenproduktion von allen Scannern multipliziert und so gemindert.
+- Wird zum Beispiel doppelt so viel Energie verbraucht als erzeugt wird, dann wird der Kehrwert also halb so viel an Ressourcen erzeugt.  
 
 ##Stationen
 
@@ -180,6 +185,14 @@ Ressourcentresor Kristall : Schützt 2000 * 2^Level Kristallressourcen vor der P
 Ressourcentresor Treibstoff : Schützt 1000 * 2^Level Treibstoffressourcen vor der Plünderung.
 
 ##Anlagen
+
+Anlagen Leveln nicht sondern werden einfach additiv gebaut.
+Die Zeit für den Bau von X Anlagen beträgt 2 * Gesamtkosten der Anlage * X in Minuten.
+
+Solarpanel
+
+|Anlagen|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Kosten Gesamt|Hülle|Angriff|Angriffsart|Werft- vorrausetzung|Forschungs- vorraussetzung I|Forschungs- vorraussetzung II|
+
 
 ##Einheiten
 
