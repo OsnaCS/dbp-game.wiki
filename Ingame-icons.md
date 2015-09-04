@@ -37,16 +37,16 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 |Anlagen|||
 |---| ---| --- |
 |Raketenwerfer |![Raketenwerfer](http://i.imgur.com/y3vHQ0W.png)|
-|Lasergeschütze klein |http://i.imgur.com/5mcNdvD.png|
-|Lasergeschütze groß|http://i.imgur.com/5mcNdvD.png|
-|Ionenbeschleuniger klein|http://i.imgur.com/Z1LLJiD.png|
-|Ionenbeschleuniger groß|http://i.imgur.com/Z1LLJiD.png|
-|Massenbeschleuniger|http://i.imgur.com/uzTB8uM.png|
-|orb. Waffenplattform |http://i.imgur.com/1lEeSyB.png|
+|Lasergeschütze klein |![Laser](http://i.imgur.com/5mcNdvD.png)|
+|Lasergeschütze groß|![Laser](http://i.imgur.com/5mcNdvD.png)|
+|Ionenbeschleuniger klein|![Ionen]http://i.imgur.com/Z1LLJiD.png|
+|Ionenbeschleuniger groß|![Ionen]http://i.imgur.com/Z1LLJiD.png|
+|Massenbeschleuniger|![Kinetik](http://i.imgur.com/uzTB8uM.png)|
+|orb. Waffenplattform |![Waffenplatform](http://i.imgur.com/1lEeSyB.png)|
 |??? | Felix S|
-|Solarpanel |http://i.imgur.com/NkLixLg.png|
-|Schild klein |http://i.imgur.com/WjWdOXC.png|
-|Schild groß |http://i.imgur.com/m4PzlgM.png|
+|Solarpanel |![Solarpanel](http://i.imgur.com/NkLixLg.png)|
+|Schild klein |![Schild1](http://i.imgur.com/WjWdOXC.png)|
+|Schild groß |![Schild2](http://i.imgur.com/m4PzlgM.png)|
 
 |Einheiten|||
 |---| ---| --- |
