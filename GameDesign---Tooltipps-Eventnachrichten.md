@@ -20,7 +20,7 @@ Eventnachrichten: 5XXX
 |---| ---| ---|
 |3001|Raketenwerfer| Standardverteidigungseinheit, Raketenbasierend|
 |3002|Spionagedrohne| dienen zur Spionage anderer Spieler|
-|3003|mobiler Schildgenerator| dienen zur Schildverteidigung der eigenen Flotte|
+|3003|mobiler Schild| dienen zur Schildverteidigung der eigenen Flotte|
 |3004|kleiner Schild| dienen zur Schildverteidigung des Mutterschiffes|
 |3005|großer Schild| dienen zure Schildverteidigung des Mutterschiffes|
 |3006|EMP-Schiff| dienen zur Ausschaltung gegnerischer Schilde, offensive Einheit, ionenbasierend|
