@@ -122,7 +122,62 @@ Forschungsnutzen:
 
 ##Stationen
 
+- Ein neues Mutterschiff hat direkt alle Scanner auf Level 1, sowie den Energiegenerator.
+- Jedes Level einer Station belegt einen Ausbauplatz.
+- Die aktuell benutzen Ausbauplätze sind die Summe aller Stationenlevel ohne die Erweiterungsplattform.
+- Die aktuell maximalen Ausbauplätze sind 100 + Level der Erweiterungsplattform * 10
+- Sind alle Ausbauplätze belegt kann nur die Erweiterungsplattform gebaut werden.
+- Die Bauzeit wird mit jedem Level doppelt so hoch.
+- Damit gilt die Bauzeit = (Startzeit * 2^altes Level)/(1 + 0,1 * Level des Baugebäudes) 
+- Jede Station kann unendlich hoch gelevelt werden.
 
+- Die Startzeiten sind unterteilt in 3 Tiers.
+
+|Tier|Startzeit|
+|---|---|
+1 | 2 Minuten
+2 | 4 Minuten
+3 | 8 Minuten
+
+Die Baukosten werden mit einem Faktor von 500 in der GUIAnzeige multipliziert.
+
+|Station|Tier|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Gebäude- vorrausetzung|
+|---|---|---|---|---|---|
+Scanner Metall|1|4|1|0| 
+Scanner Kristall|1|2|2|0| 
+Scanner Treibstoff|1|2|0|1| 
+Energiegenerator|1|0|1|1| 
+Verbrennungsgenerator|2|4|0|1| 
+Baugebäude|1|2|1|0| 
+Werft|2|4|0|1| 
+Forschungsgebäude|2|0|2|1|
+Erweiterungsplattform|3|8|0|2| 
+Reparaturgebäude|3|8|4|0| 
+Ressourcenlager Metall|1|3|1|0|
+Ressourcenlager Kristall|1|1|2|0|
+Ressourcenlager Treibstoff|1|1|0|1|
+Ressourcentresor Metall|2|6|2|0| 
+Ressourcentresor Kristall|2|2|4|0|
+Ressourcentresor Treibstoff|2|2|0|2|
+
+
+Stationennutzen:
+Scanner Metall : 
+Scanner Kristall : 
+Scanner Treibstoff : 
+Energiegenerator : 
+Verbrennungsgenerator : 
+Baugebäude : 
+Werft : 
+Forschungsgebäude : 
+Erweiterungsplattform : 
+Reparaturgebäude : 
+Ressourcenlager Metall : 
+Ressourcenlager Kristall : 
+Ressourcenlager Treibstoff: 
+Ressourcentresor Metall : 
+Ressourcentresor Kristall :
+Ressourcentresor Treibstoff :
 
 ##Anlagen
 
@@ -198,6 +253,11 @@ Würfelt der Zufallswert unter folgende Formel, wird der gegnerische Schild auß
 - Am Ende des Zugs werden die gegnerischen Einheiten Zahlen gepunktet. Obacht: Bsp.: Sollte Gesamthülle von 10 Schiffen 100 sein und der Schaden 55 ==> Es verbleiben 5 Schiffe, aber die Gesamthülle beträgt 45.
 - Sinkt eine Gesamthülle auf kleiner gleich 0 nach Abzug des Schadens verfällt der restliche Schaden und kann damit einfach ignoriert werden.
 - Da erst am Ende des Zugs die Einheiten zahlen geupdatet werden und nur der Gesamthüllenwert aktuell ist, ist es möglich mit einer Gruppe auf eine schon zerstörte Zielgruppe zu schießen, dieser Schaden verfällt dann komplett.
+- Am Ende des gesamten Kampfes werden X% der Anlagen des Verteidigers wiederhergestellt.
+  - X% = (0,5 - (0,5 / (1 + 0,1 * Level des Reparaturgebäudes))) ( * 100( damit es % sind))
+  - Dies geschieht für jeden Anlagentyp gleichverteilt und es wird so wiederhergestellt, dass X nicht überschritten wird.
+  - Sollten also Einheiten mit Wert von 70 wiederhergestellt werden, und dieser Einheitentyp ist pro Einheit 40 Wert. Dann wird nur eine Einheit(Wert 40) wiederhergestellt, da zwei Einheiten(Wert 80) den X Wert überschreiten.
+
 
 Der Gesamtschaden eines schießenden Einheitstyps berechnet sich wie folgt:
 - Anzahl der Einheiten * Angriffspunkte * (1 + 0,1 * Level der Waffenforschung des Einheitentyps)
