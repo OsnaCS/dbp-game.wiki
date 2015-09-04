@@ -143,22 +143,22 @@ Die Baukosten werden mit einem Faktor von 500 in der GUIAnzeige multipliziert.
 
 |Station|Tier|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Gebäude- vorrausetzung|
 |---|---|---|---|---|---|
-Scanner Metall|1|4|1|0| 
-Scanner Kristall|1|2|2|0| 
-Scanner Treibstoff|1|2|0|1| 
-Energiegenerator|1|0|1|1| 
-Verbrennungsgenerator|2|4|0|1| 
-Baugebäude|1|2|1|0| 
-Werft|2|4|0|1| 
-Forschungsgebäude|2|0|2|1|
-Erweiterungsplattform|3|8|0|2| 
-Reparaturgebäude|3|8|4|0| 
-Ressourcenlager Metall|1|3|1|0|
-Ressourcenlager Kristall|1|1|2|0|
-Ressourcenlager Treibstoff|1|1|0|1|
-Ressourcentresor Metall|2|6|2|0| 
-Ressourcentresor Kristall|2|2|4|0|
-Ressourcentresor Treibstoff|2|2|0|2|
+Scanner Metall|1|4|1|0|/
+Scanner Kristall|1|2|2|0|/ 
+Scanner Treibstoff|1|2|0|1|/ 
+Energiegenerator|1|0|1|1|/
+Verbrennungsgenerator|2|4|0|1|Energiegenerator 4 
+Baugebäude|1|2|1|0|/
+Werft|2|4|0|1|Baugebäude 2
+Forschungsgebäude|2|0|2|1|Baugebäude 4
+Erweiterungsplattform|3|8|0|2|Baugebäude 10
+Reparaturgebäude|3|8|4|0|Baugebäude 8
+Ressourcenlager Metall|1|3|1|0|/
+Ressourcenlager Kristall|1|1|2|0|/
+Ressourcenlager Treibstoff|1|1|0|1|/
+Ressourcentresor Metall|2|6|2|0|Ressourcenlager Metall 4
+Ressourcentresor Kristall|2|2|4|0|Ressourcenlager Kristall 4
+Ressourcentresor Treibstoff|2|2|0|2|Ressourcenlager Treibstoff 4
 
 
 Stationennutzen:
@@ -229,7 +229,7 @@ Treffen die Verteidiger wird der Schaden den angreifenden Spionagesonden angerec
 
 Nun wird getestet, ob noch Spionagesonden in dem angreifenden Einheitenverband vorhanden sind, wenn ja werden diese zurückgeschickt und es wird ein Spionagebericht erstellt(siehe Spionage).
 
-####Specials
+####Specialphase
 
 Diese Phase wird für beide Parteien durchgeführt und bestimmt, ob die gegnerische Partei in der Kampfphase ihren Schild erhält oder nicht.
 
@@ -237,7 +237,7 @@ Sei X die Anzahl der eigenen EMP-Schiffe.
 Würfelt der Zufallswert unter folgende Formel, wird der gegnerische Schild außer Kraft gesetzt:
 - Schwelle = (1-1/(1+0,5*X))
 
-####Kampf
+####Kampfphase
 
 - Angreifer beginnen.
 - Es wird über jeden Einheitentyp iteriert von Stark nach schwach.
@@ -253,11 +253,6 @@ Würfelt der Zufallswert unter folgende Formel, wird der gegnerische Schild auß
 - Am Ende des Zugs werden die gegnerischen Einheiten Zahlen gepunktet. Obacht: Bsp.: Sollte Gesamthülle von 10 Schiffen 100 sein und der Schaden 55 ==> Es verbleiben 5 Schiffe, aber die Gesamthülle beträgt 45.
 - Sinkt eine Gesamthülle auf kleiner gleich 0 nach Abzug des Schadens verfällt der restliche Schaden und kann damit einfach ignoriert werden.
 - Da erst am Ende des Zugs die Einheiten zahlen geupdatet werden und nur der Gesamthüllenwert aktuell ist, ist es möglich mit einer Gruppe auf eine schon zerstörte Zielgruppe zu schießen, dieser Schaden verfällt dann komplett.
-- Am Ende des gesamten Kampfes werden X% der Anlagen des Verteidigers wiederhergestellt.
-  - X% = (0,5 - (0,5 / (1 + 0,1 * Level des Reparaturgebäudes))) ( * 100( damit es % sind))
-  - Dies geschieht für jeden Anlagentyp gleichverteilt und es wird so wiederhergestellt, dass X nicht überschritten wird.
-  - Sollten also Einheiten mit Wert von 70 wiederhergestellt werden, und dieser Einheitentyp ist pro Einheit 40 Wert. Dann wird nur eine Einheit(Wert 40) wiederhergestellt, da zwei Einheiten(Wert 80) den X Wert überschreiten.
-
 
 Der Gesamtschaden eines schießenden Einheitstyps berechnet sich wie folgt:
 - Anzahl der Einheiten * Angriffspunkte * (1 + 0,1 * Level der Waffenforschung des Einheitentyps)
@@ -280,6 +275,32 @@ Schildpunkte der Einheiten, die ein Schild erzeugen:
 - Der kleine Schild besitzt 100 Schildpunkte.
 - Der grosse Schild besitzt 500 Schildpunkte.
 - Der mobile Schild besitzt   5 Schildpunkte.
+
+####Endphase
+- Am Ende des gesamten Kampfes werden X% der Anlagen des Verteidigers wiederhergestellt.
+  - X% = (0,5 - (0,5 / (1 + 0,1 * Level des Reparaturgebäudes))) ( * 100( damit es % sind))
+  - Dies geschieht für jeden Anlagentyp gleichverteilt und es wird so wiederhergestellt, dass X nicht überschritten wird.
+  - Sollten also Einheiten mit Wert von 70 wiederhergestellt werden, und dieser Einheitentyp ist pro Einheit 40 Wert. Dann wird nur eine Einheit(Wert 40) wiederhergestellt, da zwei Einheiten(Wert 80) den X Wert überschreiten.
+
+- Sollte der Angreifer gewonnen haben, erhält alle Ressourcen vom Verteidiger, sofern diese nicht im Tresor versteckt sind und er den nötigen Lagerraum nach dem Kampf noch übrig hat.
+  - Bsp.: Der Verteidiger besitzt 800.000 Metall, 500.000 Kristall und 200.000 Treibstoff.
+  - Der Angreifer hat an Lagerraum als Summe 400.000
+  - Der Verteidiger hat einen Metalltresor für 300.000 Einheiten.
+  - Der Verteidiger hat einen Kristalltresor für 300.000 Einheiten.
+  - Der Verteidiger hat einen Treibstofftresor für 100.000 Einheiten.
+  - Der Angreifer sieht also nur 500.000 Metall, 200.000 Kristall und 100.000 Treibstoff.
+  - Nun wird ein Quotient berechnet vom Lagerraum und den sichtbaren Ressourcen.
+    - Quotient = (Lagerraum / Sichtbare Ressourcen)
+    - Im Beispiel Quotient = 400.000/800.000 = 0,5.
+  - Der Angreifer erhält nun Quotient * Ressource als Kampfgewinn.
+  - Im Beispiel also 0,5 * 500.000 = 250.000 Metall, 0,5 * 200.000 = 100.000 Kristall und 0,5 * 100.000 = 50.000 Treibstoff.
+
+
+- Beide Parteien erhalten ihre Rangpunkterhöhungen abhängig von den Einheitenwerten, die sie beim Gegner zerstört haben.
+  - Bsp.: Man hat beim Gegner 2 Jäger und einen kleinen Transporter zerstört.
+  - Ein Jäger hat den Wert 4, da er 2 Metall(Wert 1) kostet und 1 Kristall(Wert 2)
+  - Ein kleiner Transporter hat den Wert 9, da er 5 Metall(Wert 1) kostet und 2 Kristall(Wert 2)
+  - Damit erhält man nun 2 * 4 + 1 * 9 Rangpunkte.
 
 ###Handel
 
