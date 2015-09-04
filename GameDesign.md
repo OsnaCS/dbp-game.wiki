@@ -63,8 +63,13 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 
 ##Forschung
 
-Die Forschungszeit wird mit jedem Level doppelt so hoch.
-Die Startzeiten sind unterteilt in 4 Tiers.
+- Die Forschungszeit wird mit jedem Level doppelt so hoch.
+- Jede Forschung kann unendlich hoch gelevelt werden nur drei Forschungen besitzen einen Maximalwert:
+  -  Pilotentraining Max. Wert = 20
+  - Pionierausbildung Max. Wert = 6
+  - Netzwerk Max. Wert = 8
+
+- Die Startzeiten sind unterteilt in 4 Tiers.
 
 |Tier|Startzeit|
 |---|---|
@@ -121,7 +126,20 @@ Netzwerk|4|0|160|100|12|Spionage 12|/
 
 ####Spionagephase
 
+Alle Verteidigende Einheiten feuern direkt ohne Schild auf die angreifenden Spionagesonden.
 
+Sie treffen, sobald ihr Zufallstrefferwert zwischen 0 und 1 unterhalb des Ergebnisses folgender Formel liegt:
+- Schwelle = (Spionagelevel des Verteidigers - Spionagelevel des Angreifers)*0,05 + 0,5
+
+Treffen die Verteidiger wird der Schaden den angreifenden Spionagesonden angerechnet.
+
+Nun wird getestet, ob noch Spionagesonden in dem angreifenden Einheitenverband vorhanden sind, wenn ja werden diese zurückgeschickt und es wird ein Spionagebericht erstellt(siehe Spionage).
+
+####Specials
+
+
+
+####Kampf
 
 ###Handel
 
