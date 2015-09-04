@@ -46,9 +46,9 @@ die verschiedenen Angriffs-, Hüllen-, etc. Werte müssen in die Tooltipps ergä
 
 |ID|Stationen|Tooltipp|
 |---|---| ---|
-|2001|Scanner Metall| dient zur kontinuierlichen Metallgewinnung|
-|2002|Scanner Kristall|dient zur kontinuierlichen Kristallgewinnung|
-|2003|Scanner Treibstoff|dient zur kontinuierlichen Treibstoffgewinnung|
+|2001|Kollektor Metall| dient zur kontinuierlichen Metallgewinnung|
+|2002|Kollektor Kristall|dient zur kontinuierlichen Kristallgewinnung|
+|2003|Kollektor Treibstoff|dient zur kontinuierlichen Treibstoffgewinnung|
 |2004|Forschungsstation| dient zur Erforschung neuer Technologien|
 |2005|Baugebäude| baut Gebäude|
 |2006|Werft| baut defensive und offensive Einheiten|
