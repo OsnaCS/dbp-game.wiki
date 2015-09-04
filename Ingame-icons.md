@@ -5,16 +5,16 @@ Bildgröße 256x256 Pixel mit Hintergrund Format: PNG
 
 |Forschung:|Person|
 |---| ---|
-|Hülle | Artur b|
-|Laser | Felix S.|
-|Spionage | Sebastian R.|
-|Triebwerke | Atrur B.|
-|Ionen||
-|Schilde | Artur B|
-|Pilotentraining||
-|Kinetik | Patrick P|
-|Pioniersausbildung | Artur B|
-|Netzwerk | Alex T|
+|Hülle |![Hülle](http://i.imgur.com/h1MSKms.png)|
+|Laser |![Laser](http://i.imgur.com/Qc9zrRD.png)|
+|Spionage |![Spionage](http://i.imgur.com/Syu9zSf.png)|
+|Triebwerke |![Triebwerke](http://i.imgur.com/38OX6ms.png)|
+|Ionen|![Ion](http://i.imgur.com/ZKzFXR3.png)|
+|Schilde |![Schild](http://i.imgur.com/Y6nGYWO.png)|
+|Pilotentraining|![Pilot](http://i.imgur.com/Hw9gRi1.png)|
+|Kinetik |![Kinetik](http://i.imgur.com/BjokJeC.png)|
+|Pioniersausbildung |![Pionier](http://i.imgur.com/vztSkSE.png)|
+|Netzwerk |![Netzwerk](http://i.imgur.com/orQmZNV.png)|
 
 |Stationen|Person|
 |---| ---|
