@@ -24,7 +24,7 @@ Eventnachrichten: 5XXX
 |3004|kleiner Schild| dienen zur Schildverteidigung des Mutterschiffes|
 |3005|großer Schild| dienen zur Schildverteidigung des Mutterschiffes|
 |3006|EMP-Schiff| dienen zur Ausschaltung gegnerischer Schilde, offensive Einheit, ionenbasierend|
-|3007|Bombenteleporter| offensive Einheit, effektiv gegen orbitale Waffenplattform(+99900%)|
+|3007|Bombenteleporter| offensive Einheit, effektiv gegen orbitale Waffenplattform(1000facher Schaden)|
 |3008|kleiner Transporter| dienen zum Transport von Ressourcen|
 |3009|großer Transporter| dienen zum Transport von Ressourcen|
 |3010|Ressourcenschiff| dienen zur Erforschung des unbekannten Weltraumes|
