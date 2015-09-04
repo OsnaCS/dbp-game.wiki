@@ -46,6 +46,7 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 - Ein Benutzer besitzt einen Rangpunktestand.
 - Ein Benutzer besitzt eine Tabelle mit allen Nachrichten die ihm zukamen, sowie dem Absender und einem Zeitstempel.
 - Ein Benutzer besitzt 1-9 Mutterschiffe.
+- Der Benutzer darf zu jeder Zeit maximal 3 + Level der Pioniersausbildung viele Mutterschiffe haben.
 - Ein Benutzer besitzt eine Tabelle mit jeder Forschung und dem aktuellen Level.
 - Ein Benutzer besitzt einen Zeitstempel der letzten Aktualisierung.
 - Ein Benutzer besitzt eine Tabelle mit allen Einheitsverbänden, die unterwegs sind. Die Informationen sind:
@@ -64,6 +65,7 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 ##Forschung
 
 - Die Forschungszeit wird mit jedem Level doppelt so hoch.
+- Damit gilt die Forschungszeit = (Startzeit*2^altes Level)/(1 + 0,1 * Level des Forschungsgebäudes) 
 - Jede Forschung kann unendlich hoch gelevelt werden nur drei Forschungen besitzen einen Maximalwert:
   - Pilotentraining Max. Wert = 20
   - Pionierausbildung Max. Wert = 6
@@ -78,7 +80,7 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 3 | 8 Minuten
 4 | 1 Tag
 
-Die Forschungskosten werden mit einem Faktor von 500 multipliziert.
+Die Forschungskosten werden mit einem Faktor von 500 in der GUIAnzeige multipliziert.
 
 |Forschung|Tier|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Forschungsgebäude- vorrausetzung|Forschungs- vorraussetzung I|Forschungs- vorraussetzung II|
 |---|---|---|---|---|---|---|---|
@@ -130,9 +132,25 @@ Forschungsnutzen:
 
 ##Interaktion
 
-###Neues Schiff kaufen
+###Neues Mutterschiff kaufen
+
+Man erhält durch den Button im Layout bei den Schiffen direkt ohne Zeit ein neues Mutterschiff, sofern man noch nicht zu viele Mutterschiffe hat. Es werden dann die Ressourcen abgezogen. Die Kosten betragen 400 Metall und 200 Kristall. Die Kosten werden mit dem selben Faktor der Forschung(500) in der GUIAnzeige multipliziert.
+ 
 
 ###Baulisten
+
+- Jedes Schiff speichert eine Bauliste für jedes Baugebäude(Baugebäude, Werft, Forschungsgebäude).
+- Wird nun ein Bauauftrag eingegeben(Icon geklickt) wird dies an die zuständige Bauliste weitergegeben und es wird überprüft, ob dies zulässig ist.
+- Alle Listen überprüfen nach vorhandenen Ressourcen.
+- Die Baugebäude und die Forschungsgebäude prüfen, ob schon etwas in Bau ist, da sie nur einen Auftrag groß sind.
+- Die Werft erlaubt 5 Aufträge, die nacheinander abgearbeitet werden.
+- Während Bau und Forschung das Level immer um einen erhöhen, kann man bei Werftaufträgen die Anzahl der zu bauenden Einheiten angeben. Die Bauzeit wird einfach mit der Anzahl multipliziert.
+- Die Forschungsgebäudeliste prüft zusätzlich noch in wie vielen anderen Mutterschiffen dieselbe Forschung geforscht wird. Die Gesamtanzahl aller Mutterschiffe die an derselben Forschung forschen dürfen ist Netzwerklevel + 1.
+- Wenn noch kein anderes Mutterschiff an dieser Forschung forscht wird der Auftrag ordnungsgemäß mit der definierten Forschungszeit erstellt. 
+- Wenn schon ein anderes Mutterschiff daran forscht und Netzwerk hoch genug ist, wird der Auftrag erstellt. Er kostet nun aber nichts.
+- Man berechnet die verbleibende Zeit anhand des Startzeitstempels und der aktuellen Zeit. 
+- Die neue verbleibende Zeit = (alte verbleibende Zeit / alte Gesamtzeit)*(Startzeit*2^altes Level)/(1 + 0,1 * Summierte Level aller Forschungsgebäude, die diese Forschung betreiben) 
+- Die neue Gesamtzeit ist die neu ausgerechnete verbleibende Zeit plus Differenz zwischen des Startzeitstempels und der aktuellen Zeit.
 
 ###Kampfsystem
 
