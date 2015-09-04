@@ -107,4 +107,4 @@ ressourcen:54XX
 |5403|Deine Einheiten flogen mit Gold los um neue Güter zu ertauschen, und erhielten zuerst Pferde welche sie dann weiter eintauschten, Schweine erhielten sie aber nicht.||
 |5404|Deine Einheiten kamen an einem intergalaktischen Kirmes vorbei und gewannen bei dem Spiel "Wirf de Ringe um den Saturn" einige wertvolle Ressourcen.||
 |5405|Deine Einheiten trafen auf ein Transportschiff und beuteten dieses aus ... sie fühlten sich dabei schlecht, da sie ihre Freibeuterlizenz nicht dabei hatten.||
-|5406|Deine Einheiten haben einen selstamen großen Würfel, der plötzlich klein wurde. Sie nahmen diesen und verkauften ihn an eine mechanoide Rasse.||
+|5406|Deine Einheiten haben einen seltsamen großen Würfel, der plötzlich klein wurde. Sie nahmen diesen und verkauften ihn an eine mechanoide Rasse.||
