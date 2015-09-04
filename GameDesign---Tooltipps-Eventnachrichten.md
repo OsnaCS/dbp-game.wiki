@@ -86,13 +86,13 @@ ressourcen:54XX
 |5106|Der Expeditionstrupp wurde von einem gigantischen grünlich leuchtenden Würfel angegriffen.||
 |5201|Keine deiner Einheiten kamen zurück, es wurden lediglich Trümmer gefunden.||
 |5202|Deine Einheiten haben einen katastrophalen Unfall gehabt ... vielleicht Wildwechsel?||
-|5203|Deine Einheiten haben einen Verkehrsunfall gehabt. Ihnen wurde die Vorfahrt genommen ... wobei jeder weiß, dass man Vorfahrt hat wenn man nett lächelt und winkt.||
+|5203|Deine Einheiten haben einen Verkehrsunfall gehabt. Ihnen wurde die Vorfahrt genommen ... wobei jeder weiß, dass man Vorfahrt hat, wenn man nett lächelt und winkt.||
 |5204|Deine Einheiten haben bekanntschaft mit einem Asteroiden gemacht ... von nahem.||
 |5205|Deine Einheiten wurden von einem SpaceShark gefressen, leider hört man im luftleeren Raum das JawsTheme nicht.||
-|5206|Deine Einheiten wurden ausgebeutet und ohne Treibstoff zurrück gelassen ... dabei hatten diese nichtmal eine Freibeuterlizenz dabei.||
+|5206|Deine Einheiten wurden ausgebeutet und ohne Treibstoff zurück gelassen ... dabei hatten diese nichtmal eine Freibeuterlizenz dabei.||
 |5207|Deine Einheiten flogen in ein schwarzes Loch.||
 |5208|Es gibt keine Informationen über deine Einheiten.||
-|5209|Deine Einheiten kamen verloren ihr Leben bei einem Trip per Anhalter durch die Galaxis.||
+|5209|Deine Einheiten verloren ihr Leben bei einem Trip per Anhalter durch die Galaxis.||
 |5210|Deine Einheiten kamen ums Leben, du hast Ihnen kein Handtuch mitgegeben.||
 |5211|Das rote T-Shirt brachte wohl kein Glück.||
 |5301|Deine Einheiten fanden eine verlassene Zivilisation. Sie nahmen Schiffe und goldene Tierstatuen mit.||
@@ -104,7 +104,7 @@ ressourcen:54XX
 |5307|Deine Truppen haben ihren Unwahrscheinlichkeitsdrive benutzt. Sie kamen in der Nähe eines Planeten aus, welcher sich urplötzlich in unbesetzte Schiffe umwandelte.||
 |5401|Deine Einheiten durchkämmten die Wüste (mit einem Kamm) und fanden dabei einige lohnende Ressourcen.||
 |5402|Deine Einheiten fanden einen unbewohnten Planten mit vielen Ressourcen.||
-|5403|Deine Einheiten flogen mit Gold los um neue Güter zu ertauschen, und erhielten zuerst Pferde welche sie dann weiter eintauschten, Schweine erhielten sie aber nicht.||
+|5403|Deine Einheiten flogen mit Gold los, um neue Güter zu ertauschen, und erhielten zuerst Pferde, welche sie dann weiter eintauschten, Schweine erhielten sie aber nicht.||
 |5404|Deine Einheiten kamen an einem intergalaktischen Kirmes vorbei und gewannen bei dem Spiel "Wirf de Ringe um den Saturn" einige wertvolle Ressourcen.||
 |5405|Deine Einheiten trafen auf ein Transportschiff und beuteten dieses aus ... sie fühlten sich dabei schlecht, da sie ihre Freibeuterlizenz nicht dabei hatten.||
-|5406|Deine Einheiten haben einen seltsamen großen Würfel, der plötzlich klein wurde. Sie nahmen diesen und verkauften ihn an eine mechanoide Rasse.||
+|5406|Deine Einheiten haben einen seltsamen großen Würfel gefunden, der plötzlich klein wurde. Sie nahmen diesen Würfel und verkauften ihn an eine mechanoide Rasse.||
