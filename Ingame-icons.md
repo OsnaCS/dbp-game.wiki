@@ -1,10 +1,18 @@
 BildICONS:
 
+GUIElemente:00X
 Ressourcen:10X
 Forschungen:20X
 Stationen:3XX
 Anlagen:4XX
 Einheiten:5XX
+
+|ID|GUI Elemente|Bild|
+|---|---| ---|
+|000|Default Player|![Player](http://i.imgur.com/rfPTRal.png?1)|
+|001|Cancel|![Player](http://i.imgur.com/C5wOC0d.png?1)|
+|002|Attack|![Player](http://i.imgur.com/VqKhZJc.png?1)|
+|003|OK|![Player](http://i.imgur.com/YLPkoDO.png?1)|
 
 |ID|Ressourcen|Bild|
 |---|---| ---|
