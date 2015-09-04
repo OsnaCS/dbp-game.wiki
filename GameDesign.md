@@ -130,6 +130,15 @@ Forschungsnutzen:
 
 ##Navigation
 
+Unter diesem Reiter sieht man eine Liste mit allen Einheitenverbänden die Unterwegs sind.
+Es werden alle Reisen angezeigt. Die Eigenen und die, die eigene Mutterschiffe als Ziel haben.
+Es muss dargestellt werden, welche Richtung gerade geflogen wir(Hin- oder Rückweg), sowie die Art der Reise.
+Außerdem muss klar sein, ob der Start der eigene war oder der eines Anderen.
+
+Bsp.: 
+- Links ist der Start dargestellt, Rechts das Ziel.
+- In der Mitte findet man einen Pfeil für Hin- oder Rückrichtung, sowie die verbleibende Zeit der jeweiligen Hin- oder Rückrichtung und die Art der Reise.
+
 ##Interaktion
 
 ###Neues Mutterschiff kaufen
@@ -283,12 +292,12 @@ Bergen:
 - Jede Reise weiß ihren Start und ihr Ziel, sowie die Start und die Gesamtzeit.
 - Jede Strecke ist eine einzelne Reise(Rückflug ist immer Handel).
 - Jede Reise wird bei Start und Ziel Benutzer abgespeichert und angezeigt.
-- Der Treibstoff ist nur für den Hinweg relevant.
+- Der Treibstoff ist nur für den Hinweg relevant. Es muss die doppelte Treibstoffmenge geladen werden, da man auf der Hinreise auch den Rückweg bezahlen muss.
 - Der Treibstoff ist direkt nach Start der Reise verloren und blockiert nicht mehr den Lagerraum.
 
-Die Gesamtzeit berechnet sich wie folgt:
+Die Gesamtzeit eines Hin- oder Rückwegs berechnet sich wie folgt:
 - V := Geschwindigkeit der langsamsten Einheit im Einheitsverband
 - Zeit in Minuten = ((RangpunkteStart/RangpunkteZiel)^2)*(960/V) * Randomwert(0,8;1,2)
 
-Die benötigte Treibstoffmenge berechnet sich wie folgt:
+Die benötigte Treibstoffmenge eines Hin- oder Rückwegs berechnet sich wie folgt:
 - Treibstoffmenge in Einheiten Treibstoff = (Hüllenmaß + Frachtraummaß)*(Zeit in Stunden)/(1+0,1 * Triebwerksforschungslevel)
