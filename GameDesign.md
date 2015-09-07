@@ -45,6 +45,7 @@ Siehe [#16](https://github.com/OsnaCS/dbp-game/issues/16)
 - Ein Benutzer besitzt eine ID, Emailadresse, Avatarbild, Loginname, Loginpasswort und einen Anzeigenickname.
 - Ein Benutzer besitzt einen Rangpunktestand.
 - Ein Benutzer besitzt eine Tabelle mit allen Nachrichten die ihm zukamen, sowie dem Absender und einem Zeitstempel.
+- Ein Benutzer startet ohne Rohstoffe.
 - Ein Benutzer besitzt 1-9 Mutterschiffe.
 - Der Benutzer darf zu jeder Zeit maximal 3 + Level der Pioniersausbildung viele Mutterschiffe haben.
 - Ein Benutzer besitzt eine Tabelle mit jeder Forschung und dem aktuellen Level.
