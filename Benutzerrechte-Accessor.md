@@ -23,3 +23,4 @@ Z.B.: `User.find_by_username("Dummy").is_user`
       `@user.is_user`
 
 Ein User besitzt außerdem alle Rechte von niedrigeren Rechteleveln.
+Somit muss nicht immer der ganze Content neu gecoded werden für jede Rechteebene, sondern an den passenden Stellen für höher rangige User erweitert werden.
