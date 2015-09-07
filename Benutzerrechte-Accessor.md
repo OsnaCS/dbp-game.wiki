@@ -21,3 +21,5 @@ An jeder Benutzerinstanz können diese Funktionen ausgeführt werden.
 Z.B.: `User.find_by_username("Dummy").is_user`
       `User.find_by_username("Dummy").is_superadmin`
       `@user.is_user`
+
+Ein User besitzt außerdem alle Rechte von niedrigeren Rechteleveln.
