@@ -219,7 +219,7 @@ Hüllenfaktor ist 1000.
 Angriffsfaktor ist 10.
 Frachtraumfaktor ist 100.
 
-|Anlagen|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Kosten Gesamt|Hülle|Angriff|Angriffsart|Frachtraum|Geschwindigkeit|Werft- vorrausetzung|Forschungs- vorraussetzung I|Forschungs- vorraussetzung II|
+|Einheiten|Kosten Metall|Kosten Kristall|Kosten Treibstoff|Kosten Gesamt|Hülle|Angriff|Angriffsart|Frachtraum|Geschwindigkeit|Werft- vorrausetzung|Forschungs- vorraussetzung I|Forschungs- vorraussetzung II|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 Expeditionsschiff|40|0|10|80|50|2|Laser|400|8|6|Triebwerk 4|Laser 4
 Kleiner Transporter|5|2|0|9|2|0|/|80|4|4|Triebwerk 2|/
