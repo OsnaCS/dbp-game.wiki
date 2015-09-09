@@ -40,7 +40,9 @@ und danach
 
 ausführen.
 
+Nun kann auch die seeds.rb benutzt werden mit `rake db:setup`
 
 ##convention over configuration
 
 Nutzt soweit es geht die `generate` funktion von Ruby. Sie erleichtert einiges und fügt alles wichtige und 'logische' automatisch hinzu.
+
