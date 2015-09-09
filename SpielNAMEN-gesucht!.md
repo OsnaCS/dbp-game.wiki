@@ -4,9 +4,16 @@ Für grafische zwecke wären Namen mit N in der Mitte hilfreich.
 Alternativen auch gerne gesehen.
 
 Unsere Vorschläge: 
+* Aeonian
+* Lunancy
+* Mannequin
+* OsnaLancer
 * Penumbra
 * Phoenix
 * Renassaince
 * Sinecure
 * Slender
+* SpaceAvenue
+* SpaceLancer
+* SpaceLander
 * Xenoverse
