@@ -40,19 +40,19 @@ Ressourcentresor Treibstoff|2|2|0|2|Ressourcenlager Treibstoff 4
 
 
 Stationennutzen:
-Scanner Metall : Verbraucht 2^(Level) an Energie. Erzeugt 2000 * 1,5^Level Metall pro Stunde.
-Scanner Kristall : Verbraucht 2^(Level) an Energie. Erzeugt 2000 * 1,5^Level Kristall pro Stunde.
-Scanner Treibstoff : Verbraucht 2^(Level) an Energie. Erzeugt 1000 * 1,5^Level Treibstoff pro Stunde.
-Energiegenerator : Erzeugt 2^(Level+1) an Energie. 
-Verbrennungsgenerator : Erzeugt 2^(Level+1) an Energie. Verbraucht 500 * 1,5^Level Treibstoff pro Stunde.
-Baugebäude : Erhöht Baugeschwindigkeit von Stationen um 10%.
-Werft : Erhöht Baugeschwindigkeit von Einheiten und Anlagen um 10%.
-Forschungsgebäude : Erhöht Forschungsgeschwindigkeit um 10%.
-Erweiterungsplattform : Erhöht Ausbauplätze um 10.
-Reparaturgebäude : Repariert Anlagen nach einem Kampf.
-Ressourcenlager Metall : Lagerkapazität für Metall beträgt 10000 * 2^Level. 
-Ressourcenlager Kristall : Lagerkapazität für Kristall beträgt 10000 * 2^Level.
-Ressourcenlager Treibstoff: Lagerkapazität für Treibstoff beträgt 5000 * 2^Level.
-Ressourcentresor Metall : Schützt 2000 * 2^Level Metallressourcen vor der Plünderung.
-Ressourcentresor Kristall : Schützt 2000 * 2^Level Kristallressourcen vor der Plünderung.
-Ressourcentresor Treibstoff : Schützt 1000 * 2^Level Treibstoffressourcen vor der Plünderung.
+- Scanner Metall : Verbraucht 2^(Level) an Energie. Erzeugt 2000 * 1,5^Level Metall pro Stunde.
+- Scanner Kristall : Verbraucht 2^(Level) an Energie. Erzeugt 2000 * 1,5^Level Kristall pro Stunde.
+- Scanner Treibstoff : Verbraucht 2^(Level) an Energie. Erzeugt 1000 * 1,5^Level Treibstoff pro Stunde.
+- Energiegenerator : Erzeugt 2^(Level+1) an Energie. 
+- Verbrennungsgenerator : Erzeugt 2^(Level+1) an Energie. Verbraucht 500 * 1,5^Level Treibstoff pro Stunde.
+- Baugebäude : Erhöht Baugeschwindigkeit von Stationen um 10%.
+- Werft : Erhöht Baugeschwindigkeit von Einheiten und Anlagen um 10%.
+- Forschungsgebäude : Erhöht Forschungsgeschwindigkeit um 10%.
+- Erweiterungsplattform : Erhöht Ausbauplätze um 10.
+- Reparaturgebäude : Repariert Anlagen nach einem Kampf.
+- Ressourcenlager Metall : Lagerkapazität für Metall beträgt 10000 * 2^Level. 
+- Ressourcenlager Kristall : Lagerkapazität für Kristall beträgt 10000 * 2^Level.
+- Ressourcenlager Treibstoff: Lagerkapazität für Treibstoff beträgt 5000 * 2^Level.
+- Ressourcentresor Metall : Schützt 2000 * 2^Level Metallressourcen vor der Plünderung.
+- Ressourcentresor Kristall : Schützt 2000 * 2^Level Kristallressourcen vor der Plünderung.
+- Ressourcentresor Treibstoff : Schützt 1000 * 2^Level Treibstoffressourcen vor der Plünderung.
