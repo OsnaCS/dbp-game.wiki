@@ -1,5 +1,3 @@
-##Einheiten
-
 Einheiten Leveln nicht sondern werden einfach additiv gebaut.
 Die Zeit für den Bau von X Einheiten beträgt 2 * Gesamtkosten der Einheiten * X in Minuten.
 
