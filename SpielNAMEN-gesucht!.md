@@ -5,7 +5,7 @@ Alternativen auch gerne gesehen.
 
 Unsere Vorschläge: 
 * Aeonian
-*Endless Odysee
+* Endless Odysee
 * Lunancy
 * Mannequin
 * OsnaLancer
