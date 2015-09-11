@@ -6,6 +6,7 @@ Alternativen auch gerne gesehen.
 Unsere Vorschläge: 
 * Aeonian
 * Endless Odysee
+* Grandular
 * Lunancy
 * Mannequin
 * OsnaLancer
