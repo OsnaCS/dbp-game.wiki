@@ -179,7 +179,7 @@ Eine Nachricht besitzt einen Inhalt einen Zeitstempel und einen Absender und wir
 - Es wird die Expeditionsdauer vorweg als Gesamtreisezeit in Stunden gewählt.
 - Zuerst wird gewürfelt, ob überhaupt etwas passiert ist.
   - Dies ist abhängig von der Zeit die gewählt wurde.
-  - Schwelle ab der beim Würfeln etwas passiert = 1 - (1 / (1 + Reisezeit in h))
+  - Schwelle ab der beim Würfeln etwas passiert = 1 - (1 / (1 + (Reisezeit in h* 0,2 )))
 - Es gibt nun vier verschiedene Events, wobei ausgewürfelt wird, welches eintritt.
 - Für jedes Event gibt es verschiedene Nachrichten, diese werden gleichmäßig zufällig verteilt ausgewürfelt.
 
