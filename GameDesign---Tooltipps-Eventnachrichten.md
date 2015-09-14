@@ -1,7 +1,7 @@
 Um Notifications an einen User zu senden, muss an der dafür vorgesehenen Berechnung im Spiel eine Notification ausgelöst werden und für den User in die Datenbank eingetragen werden.
 
 In Ruby Code lässt sich das ganze nach unserer bisherigen Implementierung so lösen:
-`current_user.notifications.create(message: Message.find_by_code(CODE) info: "Place your custom string here!")`
+`current_user.notifications.create(message: Message.find_by_code(CODE), info: "Place your custom string here!")`
 Der **CODE** ist aus der Liste unten zu entnehmen. Nur diese Zeile ist notwendig um eine Notification zu vermerken. **Achtung:** derzeit sind nicht alle Messages in der Datenbank vorhanden, daher müssen diese erst eingetragen werden.
 
 Forschung:4XXX
