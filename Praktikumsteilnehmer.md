@@ -6,6 +6,7 @@
 
 - Nils Affing: @NilsAffing
 - Alexander Altemöller: @AlexanderAltemoeller
+- David Bartholomäus: @dbarthol
 - Nils Baumgartner: @Jack5496
 - Artur Burghardt: @arturunios
 - Heiner Burke: @heburke
@@ -20,4 +21,3 @@
 - Andreas Schröder: @AndreasSchroeder
 - Maren Steinkamp: @MarenSteinkamp
 - Alexander Tessmer: @fizzule
-- David Bartholomäus: @dbarthol
