@@ -1,3 +1,10 @@
+Rangpunkte von einem User könnten mit der folgenden Methode an einem User Object erhöht werden.
+
+```ruby
+incr_user_rank(points)
+```
+`current_user.incr_user_rank(500)`
+
 
 ## Rangliste
 
