@@ -185,10 +185,10 @@ Eine Nachricht besitzt einen Inhalt einen Zeitstempel und einen Absender und wir
 
 |Event|Wahrscheinlichkeitsraum|Beschreibung|
 |---|---|---|
-Zerstörung|0,0-0,2|Alle Einheiten der Expeditionsflotte werden zerstört
-Kampf|0,2-0,4|Es werden Einheiten abhängig zur Expeditionsflotte zufällig generiert und es findet ein Kampf statt. Kampfstärke der Piraten zufällig zwischen 70% und 130% der Expeditionsflotte.
-Ressourcen|0,4-0,8|Es werden zufällig 30%-200% nur vom Lagerraum der speziellen Ressourcen-/Expeditionsschiffe gedroppt. Es werden zwei Werte zwischen 0 und 1 ausgewürfelt und diese Geben die prozentuale Verteilung der drei Ressourcen an. Die Ressourcen können aber auch von den Begleitschiffen zurücktransportiert werden.
-Bergen|0,8-1,0|Man bekommt gefundene Einheiten. Es wird für jede Einheit zufällig gewürfelt, welche man bekommt. Es wird der Wert der gefundenen Einheiten aufsummiert und man hört auf mit dem Würfeln, sobald 10% des Einheitswertes der Expeditionsflotte überschritten werden.
+Zerstörung|10%|Alle Einheiten der Expeditionsflotte werden zerstört
+Kampf|20%|Es werden Einheiten abhängig zur Expeditionsflotte zufällig generiert und es findet ein Kampf statt. Kampfstärke der Piraten zufällig zwischen 70% und 130% der Expeditionsflotte.
+Ressourcen|50%|Es werden zufällig 30%-200% nur vom Lagerraum der speziellen Ressourcen-/Expeditionsschiffe gedroppt. Es werden zwei Werte zwischen 0 und 1 ausgewürfelt und diese Geben die prozentuale Verteilung der drei Ressourcen an. Die Ressourcen können aber auch von den Begleitschiffen zurücktransportiert werden.
+Bergen|20%|Man bekommt gefundene Einheiten. Es wird für jede Einheit zufällig gewürfelt, welche man bekommt. Es wird der Wert der gefundenen Einheiten aufsummiert und man hört auf mit dem Würfeln, sobald 10% des Einheitswertes der Expeditionsflotte überschritten werden.
 
 Bergen:
 - Mit 10% Chance bekommt man einen Kreuzer(Wert 100).
