@@ -13,3 +13,5 @@
   - Art der Reise
   - Startzeit
   - Gesamtreisezeit
+  - Startmutterschiff
+  - Zielmutterschiff
