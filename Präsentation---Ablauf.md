@@ -1,5 +1,5 @@
-Einleitung: 
-Layout: Kevin Rüter
+* Einleitung: 
+* Layout: Kevin Rüter
 Account Management / Nachrichten: Christian Reinhard
 Schiffe:
 Management:
