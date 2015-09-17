@@ -12,4 +12,4 @@
 * Einheiten/Flotten: Nils Affing
 * Expeditionen: Patrick Pfeiffer, Artur Burghardt
 * Kampfsystem/Punkte/Rangliste: Andreas Schröder, David Bartholomäus
-* Sicherheit: Alexander Altemöller
+* Sicherheit: Alexander Altemöller(diagramm)
